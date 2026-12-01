@@ -1,0 +1,840 @@
+{
+  "meta": {
+    "date": "2026-12-02",
+    "weekday": "星期三",
+    "edition": "LIVE · 20261202",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-02 00:11 CST",
+    "capturedAt": "2026-12-02T00:11:35+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 last30days-skill。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "2 个信号属于近 14 天新建或发布，3 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "openvino",
+          "url": "https://github.com/openvinotoolkit/openvino"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "2",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "3",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "Claude-BugHunter 是当前增长最明显的公开信号。",
+      "evidence": "+1,590 stars / today",
+      "sources": [
+        {
+          "label": "Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "minimind",
+          "url": "https://github.com/jingyaogong/minimind"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 82,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Xiaomi-Lens-0 · PH 发布 2 天。",
+      "sources": [
+        {
+          "label": "Xiaomi-Lens-0",
+          "url": "https://www.producthunt.com/products/xiaomi-lens-0"
+        },
+        {
+          "label": "One",
+          "url": "https://www.producthunt.com/products/one-11"
+        },
+        {
+          "label": "Responsly AI",
+          "url": "https://www.producthunt.com/products/responsly-ai"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 88,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 3 个实质更新；最高信号为 app-store-compliance · 近 1 天有 Release。",
+      "sources": [
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "openvino",
+          "url": "https://github.com/openvinotoolkit/openvino"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 79,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+1,590 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Xiaomi-Lens-0 · PH 发布 2 天。",
+      "变化信号：确认 3 个实质更新；最高信号为 app-store-compliance · 近 1 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "label": "app-store-compliance",
+        "url": "https://github.com/mjmirza/app-store-compliance"
+      },
+      {
+        "label": "Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "label": "superpowers",
+        "url": "https://github.com/obra/superpowers"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "last30days-skill",
+      "owner": "mvanhorn",
+      "category": "Agent 技能与工具",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "delta": "GitHub Daily Trending #10，近周期新增 754 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+754 stars / today",
+      "heat": 81,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 312 天",
+          "score": 24,
+          "ageDays": 312,
+          "firstSeenAt": "2026-11-17",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+754 stars / today",
+          "score": 97,
+          "rankDaily": 10,
+          "rankWeekly": 6,
+          "starsSince": 754,
+          "snapshotStarDelta": 961,
+          "totalStars": 78720
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 4 天有 Release",
+          "score": 76,
+          "material": true,
+          "pushedAt": "2026-12-01T14:47:55Z",
+          "latestRelease": {
+            "name": "v4.8.1",
+            "tag": "v4.8.1",
+            "publishedAt": "2026-11-28T07:33:36Z",
+            "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-01-23T20:37:37Z",
+        "pushedAt": "2026-12-01T14:47:55Z",
+        "totalStars": 78720,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "app-store-compliance",
+      "owner": "mjmirza",
+      "category": "Agent 技能与工具",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "delta": "GitHub Daily Trending #12，近周期新增 569 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+569 stars / today",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 179 天",
+          "score": 24,
+          "ageDays": 179,
+          "firstSeenAt": "2026-11-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+569 stars / today",
+          "score": 90,
+          "rankDaily": 12,
+          "rankWeekly": null,
+          "starsSince": 569,
+          "snapshotStarDelta": 709,
+          "totalStars": 10073
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-01T15:05:04Z",
+          "latestRelease": {
+            "name": "2.5.6. Plugin directory build, citation fix, fewer false findings",
+            "tag": "v2.5.6",
+            "publishedAt": "2026-12-01T12:39:24Z",
+            "url": "https://github.com/mjmirza/app-store-compliance/releases/tag/v2.5.6"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-06-06T11:29:45Z",
+        "pushedAt": "2026-12-01T15:05:04Z",
+        "totalStars": 10073,
+        "language": "Shell",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "openvino",
+      "owner": "openvinotoolkit",
+      "category": "模型与推理",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "delta": "GitHub Daily Trending #8，近周期新增 165 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+165 stars / today",
+      "heat": 77,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 2970 天",
+          "score": 24,
+          "ageDays": 2970,
+          "firstSeenAt": "2026-11-19",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+165 stars / today",
+          "score": 88,
+          "rankDaily": 8,
+          "rankWeekly": null,
+          "starsSince": 165,
+          "snapshotStarDelta": 201,
+          "totalStars": 13417
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-01T16:01:48Z",
+          "latestRelease": {
+            "name": "2026.5.0",
+            "tag": "2026.5.0",
+            "publishedAt": "2026-11-30T15:09:28Z",
+            "url": "https://github.com/openvinotoolkit/openvino/releases/tag/2026.5.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2018-10-15T10:54:40Z",
+        "pushedAt": "2026-12-01T16:01:48Z",
+        "totalStars": 13417,
+        "language": "C++",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "Claude-BugHunter",
+      "owner": "elementalsouls",
+      "category": "Agent 技能与工具",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "delta": "GitHub Daily Trending #1，近周期新增 1,590 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,590 stars / today",
+      "heat": 76,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 211 天",
+          "score": 24,
+          "ageDays": 211,
+          "firstSeenAt": "2026-11-16",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,590 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": null,
+          "starsSince": 1590,
+          "snapshotStarDelta": 2078,
+          "totalStars": 31195
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-12-01T04:35:35Z",
+          "latestRelease": {
+            "name": "v2.1 — community skills · CI gate · security fixes",
+            "tag": "v2.1",
+            "publishedAt": "2026-06-05T16:15:13Z",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-05-05T11:22:32Z",
+        "pushedAt": "2026-12-01T04:35:35Z",
+        "totalStars": 31195,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "superpowers",
+      "owner": "obra",
+      "category": "Agent 技能与工具",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "delta": "GitHub Daily Trending #2，近周期新增 1,020 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,020 stars / today",
+      "heat": 76,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/obra/superpowers",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 418 天",
+          "score": 24,
+          "ageDays": 418,
+          "firstSeenAt": "2026-11-02",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,020 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": null,
+          "starsSince": 1020,
+          "snapshotStarDelta": 1292,
+          "totalStars": 331468
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 4 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-11-28T05:13:56Z",
+          "latestRelease": {
+            "name": "v7.0.2",
+            "tag": "v7.0.2",
+            "publishedAt": "2026-11-03T22:17:54Z",
+            "url": "https://github.com/obra/superpowers/releases/tag/v7.0.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-10-09T19:45:18Z",
+        "pushedAt": "2026-11-28T05:13:56Z",
+        "totalStars": 331468,
+        "language": "Shell",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "minimind",
+      "owner": "jingyaogong",
+      "category": "模型与推理",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "delta": "GitHub Daily Trending #4，近周期新增 696 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+696 stars / today",
+      "heat": 76,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/jingyaogong/minimind",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 858 天",
+          "score": 24,
+          "ageDays": 858,
+          "firstSeenAt": "2026-11-18",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+696 stars / today",
+          "score": 100,
+          "rankDaily": 4,
+          "rankWeekly": null,
+          "starsSince": 696,
+          "snapshotStarDelta": 909,
+          "totalStars": 74174
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 6 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-11-26T08:55:11Z",
+          "latestRelease": {
+            "name": "MiniMind Docs",
+            "tag": "v2",
+            "publishedAt": "2025-10-21T14:37:05Z",
+            "url": "https://github.com/jingyaogong/minimind/releases/tag/v2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2024-07-27T04:34:12Z",
+        "pushedAt": "2026-11-26T08:55:11Z",
+        "totalStars": 74174,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Xiaomi-Lens-0",
+      "maker": "Rohan Chaubey",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "A 4B open model that points to objects at pixel level",
+      "signal": "公开 Feed 于 2026-12-01 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 73,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-02",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-30T05:23:32-08:00",
+          "updatedAt": "2026-12-01T08:10:39-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-30T05:23:32-08:00",
+        "updatedAt": "2026-12-01T08:10:39-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "One",
+      "maker": "Paul Krishnamurthy",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "The trust layer for AI agents",
+      "signal": "公开 Feed 于 2026-12-01 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 59,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/one-11",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 8 天",
+          "score": 57,
+          "ageDays": 8,
+          "firstSeenAt": "2026-12-02",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 7 位",
+          "score": 60,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-23T15:57:48-08:00",
+          "updatedAt": "2026-12-01T08:08:52-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-23T15:57:48-08:00",
+        "updatedAt": "2026-12-01T08:08:52-08:00",
+        "feedRank": 7
+      }
+    },
+    {
+      "name": "Responsly AI",
+      "maker": "Zain Sheikh",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "AI that replies to your Google reviews for you",
+      "signal": "公开 Feed 于 2026-12-01 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 47,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/responsly-ai",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 20 天",
+          "score": 45,
+          "ageDays": 20,
+          "firstSeenAt": "2026-12-02",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 10 位",
+          "score": 51,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近期进入 Feed",
+          "score": 42,
+          "material": false,
+          "publishedAt": "2026-11-12T04:39:49-08:00",
+          "updatedAt": "2026-12-01T06:57:58-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-12T04:39:49-08:00",
+        "updatedAt": "2026-12-01T06:57:58-08:00",
+        "feedRank": 10
+      }
+    },
+    {
+      "name": "DripRaven",
+      "maker": "Josef Büttgen",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Run WhatsApp campaigns from the AI you already use",
+      "signal": "公开 Feed 于 2026-12-01 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 45,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/dripraven",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 22 天",
+          "score": 43,
+          "ageDays": 22,
+          "firstSeenAt": "2026-12-02",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 11 位",
+          "score": 48,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近期进入 Feed",
+          "score": 42,
+          "material": false,
+          "publishedAt": "2026-11-10T00:11:13-08:00",
+          "updatedAt": "2026-12-01T07:55:21-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-10T00:11:13-08:00",
+        "updatedAt": "2026-12-01T07:55:21-08:00",
+        "feedRank": 11
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "last30days-skill",
+      "change": "近 4 天有 Release",
+      "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1"
+    },
+    {
+      "name": "app-store-compliance",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/mjmirza/app-store-compliance/releases/tag/v2.5.6"
+    },
+    {
+      "name": "openvino",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/openvinotoolkit/openvino/releases/tag/2026.5.0"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "openvino",
+          "url": "https://github.com/openvinotoolkit/openvino"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Xiaomi-Lens-0",
+          "url": "https://www.producthunt.com/products/xiaomi-lens-0"
+        },
+        {
+          "label": "One",
+          "url": "https://www.producthunt.com/products/one-11"
+        },
+        {
+          "label": "Responsly AI",
+          "url": "https://www.producthunt.com/products/responsly-ai"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "openvino",
+          "url": "https://github.com/openvinotoolkit/openvino"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "last30days-skill",
+      "source": "GitHub",
+      "why": "+754 stars / today；成熟项目 · 312 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "rank": 2,
+      "name": "app-store-compliance",
+      "source": "GitHub",
+      "why": "+569 stars / today；成熟项目 · 179 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 last30days-skill 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "linkLabel": "打开 last30days-skill"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-02T00:11:35+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-02/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
