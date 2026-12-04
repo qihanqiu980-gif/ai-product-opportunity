@@ -1,0 +1,830 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "weekday": "星期五",
+    "edition": "LIVE · 20261204",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-04 09:08 CST",
+    "capturedAt": "2026-12-04T09:07:55+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 last30days-skill。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，2 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "2",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "firecrawl 是当前增长最明显的公开信号。",
+      "evidence": "+966 stars / today",
+      "sources": [
+        {
+          "label": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "label": "Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 87,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：VoxFusion Command Mode · PH 发布 1 天。",
+      "sources": [
+        {
+          "label": "VoxFusion Command Mode",
+          "url": "https://www.producthunt.com/products/voxfusion"
+        },
+        {
+          "label": "athletedata MCP",
+          "url": "https://www.producthunt.com/products/athletedata-mcp"
+        },
+        {
+          "label": "Rook for Agent Assurance",
+          "url": "https://www.producthunt.com/products/lambdatest"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 2 个实质更新；最高信号为 app-store-compliance · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 80,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+966 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：VoxFusion Command Mode · PH 发布 1 天。",
+      "变化信号：确认 2 个实质更新；最高信号为 app-store-compliance · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "label": "firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      {
+        "label": "app-store-compliance",
+        "url": "https://github.com/mjmirza/app-store-compliance"
+      },
+      {
+        "label": "Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "last30days-skill",
+      "owner": "mvanhorn",
+      "category": "Agent 技能与工具",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "delta": "GitHub Daily Trending #10，近周期新增 689 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+689 stars / today",
+      "heat": 82,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 314 天",
+          "score": 24,
+          "ageDays": 314,
+          "firstSeenAt": "2026-11-17",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+689 stars / today",
+          "score": 96,
+          "rankDaily": 10,
+          "rankWeekly": 6,
+          "starsSince": 689,
+          "snapshotStarDelta": 728,
+          "totalStars": 80232
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-03T06:41:32Z",
+          "latestRelease": {
+            "name": "v4.9.0",
+            "tag": "v4.9.0",
+            "publishedAt": "2026-12-02T15:27:16Z",
+            "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-01-23T20:37:37Z",
+        "pushedAt": "2026-12-03T06:41:32Z",
+        "totalStars": 80232,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "firecrawl",
+      "owner": "firecrawl",
+      "category": "Agent 技能与工具",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "delta": "GitHub Daily Trending #6，近周期新增 966 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+966 stars / today",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 962 天",
+          "score": 24,
+          "ageDays": 962,
+          "firstSeenAt": "2026-11-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+966 stars / today",
+          "score": 100,
+          "rankDaily": 6,
+          "rankWeekly": null,
+          "starsSince": 966,
+          "snapshotStarDelta": 960,
+          "totalStars": 216266
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-04T01:02:32Z",
+          "latestRelease": {
+            "name": "Firecrawl v2.11.0",
+            "tag": "v2.11.0",
+            "publishedAt": "2026-06-19T15:09:30Z",
+            "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2024-04-15T21:02:29Z",
+        "pushedAt": "2026-12-04T01:02:32Z",
+        "totalStars": 216266,
+        "language": "TypeScript",
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "name": "app-store-compliance",
+      "owner": "mjmirza",
+      "category": "Agent 技能与工具",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "delta": "GitHub Daily Trending #12，近周期新增 402 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+402 stars / today",
+      "heat": 78,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 181 天",
+          "score": 24,
+          "ageDays": 181,
+          "firstSeenAt": "2026-11-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+402 stars / today",
+          "score": 87,
+          "rankDaily": 12,
+          "rankWeekly": null,
+          "starsSince": 402,
+          "snapshotStarDelta": 405,
+          "totalStars": 10965
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-03T17:44:11Z",
+          "latestRelease": {
+            "name": "2.5.7. Directory build under 500 KiB, sandboxed temp folders, fewer false findings",
+            "tag": "v2.5.7",
+            "publishedAt": "2026-12-03T17:44:11Z",
+            "url": "https://github.com/mjmirza/app-store-compliance/releases/tag/v2.5.7"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-06-06T11:29:45Z",
+        "pushedAt": "2026-12-03T17:44:11Z",
+        "totalStars": 10965,
+        "language": "Shell",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "Claude-BugHunter",
+      "owner": "elementalsouls",
+      "category": "Agent 技能与工具",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "delta": "GitHub Daily Trending #1，近周期新增 1,422 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,422 stars / today",
+      "heat": 76,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 213 天",
+          "score": 24,
+          "ageDays": 213,
+          "firstSeenAt": "2026-11-16",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,422 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": null,
+          "starsSince": 1422,
+          "snapshotStarDelta": 1436,
+          "totalStars": 34472
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-12-03T08:56:13Z",
+          "latestRelease": {
+            "name": "v2.1 — community skills · CI gate · security fixes",
+            "tag": "v2.1",
+            "publishedAt": "2026-06-05T16:15:13Z",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-05-05T11:22:32Z",
+        "pushedAt": "2026-12-03T08:56:13Z",
+        "totalStars": 34472,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "superpowers",
+      "owner": "obra",
+      "category": "Agent 技能与工具",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "delta": "GitHub Daily Trending #2，近周期新增 904 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+904 stars / today",
+      "heat": 76,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/obra/superpowers",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 420 天",
+          "score": 24,
+          "ageDays": 420,
+          "firstSeenAt": "2026-11-04",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+904 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": null,
+          "starsSince": 904,
+          "snapshotStarDelta": 914,
+          "totalStars": 332266
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 6 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-11-28T05:13:56Z",
+          "latestRelease": {
+            "name": "v7.0.2",
+            "tag": "v7.0.2",
+            "publishedAt": "2026-11-03T22:17:54Z",
+            "url": "https://github.com/obra/superpowers/releases/tag/v7.0.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-10-09T19:45:18Z",
+        "pushedAt": "2026-11-28T05:13:56Z",
+        "totalStars": 332266,
+        "language": "Shell",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "diagram-design",
+      "owner": "cathrynlavery",
+      "category": "Agent 技能与工具",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "delta": "GitHub Daily Trending #9，近周期新增 759 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+759 stars / today",
+      "heat": 76,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 231 天",
+          "score": 24,
+          "ageDays": 231,
+          "firstSeenAt": "2026-11-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+759 stars / today",
+          "score": 99,
+          "rankDaily": 9,
+          "rankWeekly": null,
+          "starsSince": 759,
+          "snapshotStarDelta": 767,
+          "totalStars": 78587
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-12-01T23:45:54Z",
+          "latestRelease": null
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-04-16T18:01:16Z",
+        "pushedAt": "2026-12-01T23:45:54Z",
+        "totalStars": 78587,
+        "language": "HTML",
+        "license": "MIT"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Wiro AI",
+      "maker": "Emin Budak",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "AI agents with their own computer do the work you outsource",
+      "signal": "公开 Feed 于 2026-12-03 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 66,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/wiro-ai",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 13 天",
+          "score": 52,
+          "ageDays": 13,
+          "firstSeenAt": "2026-12-04",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 1 位",
+          "score": 78,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-20T18:07:31-08:00",
+          "updatedAt": "2026-12-03T17:07:49-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-20T18:07:31-08:00",
+        "updatedAt": "2026-12-03T17:07:49-08:00",
+        "feedRank": 1
+      }
+    },
+    {
+      "name": "athletedata MCP",
+      "maker": "Surya",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
+      "signal": "公开 Feed 于 2026-12-03 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 72,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/athletedata-mcp",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 3 天",
+          "score": 77,
+          "ageDays": 3,
+          "firstSeenAt": "2026-12-04",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-30T09:14:23-08:00",
+          "updatedAt": "2026-12-03T17:07:27-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-30T09:14:23-08:00",
+        "updatedAt": "2026-12-03T17:07:27-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "VoxFusion Command Mode",
+      "maker": "Egor Tokarev",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Voice commands in any app using your local AI CLIs",
+      "signal": "公开 Feed 于 2026-12-03 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 71,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/voxfusion",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-04",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-02T08:22:38-08:00",
+          "updatedAt": "2026-12-03T13:43:07-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-02T08:22:38-08:00",
+        "updatedAt": "2026-12-03T13:43:07-08:00",
+        "feedRank": 5
+      }
+    },
+    {
+      "name": "Rook for Agent Assurance",
+      "maker": "Rohan Chaubey",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Test your AI agents across workflows, tools and actions",
+      "signal": "公开 Feed 于 2026-12-03 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 59,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/lambdatest",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 8 天",
+          "score": 57,
+          "ageDays": 8,
+          "firstSeenAt": "2026-12-04",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 7 位",
+          "score": 60,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-26T04:56:24-08:00",
+          "updatedAt": "2026-12-03T17:03:17-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-26T04:56:24-08:00",
+        "updatedAt": "2026-12-03T17:03:17-08:00",
+        "feedRank": 7
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "last30days-skill",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0"
+    },
+    {
+      "name": "app-store-compliance",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/mjmirza/app-store-compliance/releases/tag/v2.5.7"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "VoxFusion Command Mode",
+          "url": "https://www.producthunt.com/products/voxfusion"
+        },
+        {
+          "label": "athletedata MCP",
+          "url": "https://www.producthunt.com/products/athletedata-mcp"
+        },
+        {
+          "label": "Rook for Agent Assurance",
+          "url": "https://www.producthunt.com/products/lambdatest"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "last30days-skill",
+      "source": "GitHub",
+      "why": "+689 stars / today；成熟项目 · 314 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "rank": 2,
+      "name": "firecrawl",
+      "source": "GitHub",
+      "why": "+966 stars / today；成熟项目 · 962 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/firecrawl/firecrawl"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 last30days-skill 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "linkLabel": "打开 last30days-skill"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-04T09:07:55+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-04/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
