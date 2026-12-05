@@ -1,0 +1,835 @@
+{
+  "meta": {
+    "date": "2026-12-05",
+    "weekday": "星期六",
+    "edition": "LIVE · 20261205",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-05 15:50 CST",
+    "capturedAt": "2026-12-05T15:50:28+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 autoclip。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "2 个信号属于近 14 天新建或发布，3 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "2",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "3",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "autoclip 是当前增长最明显的公开信号。",
+      "evidence": "+4,676 stars / this week",
+      "sources": [
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "heretic",
+          "url": "https://github.com/p-e-w/heretic"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 58,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：TradingAgents · 今日首次捕获。",
+      "sources": [
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        },
+        {
+          "label": "heretic",
+          "url": "https://github.com/p-e-w/heretic"
+        },
+        {
+          "label": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 3 个实质更新；最高信号为 TradingAgents · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        },
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 83,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+4,676 stars / this week",
+      "新鲜度信号：当前最高新鲜度信号：TradingAgents · 今日首次捕获。",
+      "变化信号：确认 3 个实质更新；最高信号为 TradingAgents · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "autoclip",
+        "url": "https://github.com/zhouxiaoka/autoclip"
+      },
+      {
+        "label": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "label": "TradingAgents",
+        "url": "https://github.com/TauricResearch/TradingAgents"
+      },
+      {
+        "label": "awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "autoclip",
+      "owner": "zhouxiaoka",
+      "category": "Agent 技能与工具",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "delta": "GitHub Weekly Trending #4",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+4,676 stars / this week",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 515 天",
+          "score": 24,
+          "ageDays": 515,
+          "firstSeenAt": "2026-11-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+4,676 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 4,
+          "starsSince": 4676,
+          "snapshotStarDelta": 597,
+          "totalStars": 22179
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-05T05:19:59Z",
+          "latestRelease": {
+            "name": "AutoClip Desktop v1.6.8",
+            "tag": "v1.6.8",
+            "publishedAt": "2026-12-04T02:37:13Z",
+            "url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.8"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-07-08T04:51:15Z",
+        "pushedAt": "2026-12-05T05:19:59Z",
+        "totalStars": 22179,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "last30days-skill",
+      "owner": "mvanhorn",
+      "category": "Agent 技能与工具",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "delta": "GitHub Weekly Trending #5",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+4,550 stars / this week",
+      "heat": 83,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 315 天",
+          "score": 24,
+          "ageDays": 315,
+          "firstSeenAt": "2026-11-17",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+4,550 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 5,
+          "starsSince": 4550,
+          "snapshotStarDelta": 567,
+          "totalStars": 80799
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 3 天有 Release",
+          "score": 80,
+          "material": true,
+          "pushedAt": "2026-12-05T06:27:41Z",
+          "latestRelease": {
+            "name": "v4.9.0",
+            "tag": "v4.9.0",
+            "publishedAt": "2026-12-02T15:27:16Z",
+            "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-01-23T20:37:37Z",
+        "pushedAt": "2026-12-05T06:27:41Z",
+        "totalStars": 80799,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "TradingAgents",
+      "owner": "TauricResearch",
+      "category": "Agent 技能与工具",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "delta": "GitHub Daily Trending #11，近周期新增 215 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+215 stars / today",
+      "heat": 82,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 707,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+215 stars / today",
+          "score": 84,
+          "rankDaily": 11,
+          "rankWeekly": null,
+          "starsSince": 215,
+          "snapshotStarDelta": null,
+          "totalStars": 125313
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-04T19:03:17Z",
+          "latestRelease": {
+            "name": "v1.0.2",
+            "tag": "v1.0.2",
+            "publishedAt": "2026-12-04T19:04:05Z",
+            "url": "https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2024-12-28T03:31:08Z",
+        "pushedAt": "2026-12-04T19:03:17Z",
+        "totalStars": 125313,
+        "language": "TypeScript",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "heretic",
+      "owner": "p-e-w",
+      "category": "模型与推理",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "delta": "GitHub Weekly Trending #2",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+2,050 stars / this week",
+      "heat": 82,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/p-e-w/heretic",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 440,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+2,050 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 2,
+          "starsSince": 2050,
+          "snapshotStarDelta": null,
+          "totalStars": 45567
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 7 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-11-28T10:32:25Z",
+          "latestRelease": {
+            "name": "v2.1.0",
+            "tag": "v2.1.0",
+            "publishedAt": "2026-11-08T07:14:03Z",
+            "url": "https://github.com/p-e-w/heretic/releases/tag/v2.1.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-09-21T05:46:16Z",
+        "pushedAt": "2026-11-28T10:32:25Z",
+        "totalStars": 45567,
+        "language": "Python",
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "name": "awesome-design-md",
+      "owner": "VoltAgent",
+      "category": "Agent 技能与工具",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "delta": "GitHub Weekly Trending #6",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+3,289 stars / this week",
+      "heat": 82,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 248,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+3,289 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 6,
+          "starsSince": 3289,
+          "snapshotStarDelta": null,
+          "totalStars": 133782
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-12-02T21:06:00Z",
+          "latestRelease": null
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-03-31T16:37:01Z",
+        "pushedAt": "2026-12-02T21:06:00Z",
+        "totalStars": 133782,
+        "language": "",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "skills",
+      "owner": "mattpocock",
+      "category": "Agent 技能与工具",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "delta": "GitHub Daily Trending #1，近周期新增 694 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+694 stars / today",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mattpocock/skills",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 305 天",
+          "score": 24,
+          "ageDays": 305,
+          "firstSeenAt": "2026-11-05",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+694 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": null,
+          "starsSince": 694,
+          "snapshotStarDelta": null,
+          "totalStars": 339823
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-05T07:40:49Z",
+          "latestRelease": {
+            "name": "v1.3.2",
+            "tag": "v1.3.2",
+            "publishedAt": "2026-10-29T10:27:41Z",
+            "url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-03T11:15:53Z",
+        "pushedAt": "2026-12-05T07:40:49Z",
+        "totalStars": 339823,
+        "language": "Shell",
+        "license": "MIT"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Otari by Mozilla AI",
+      "maker": "fmerian",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Every model and tool your agents need",
+      "signal": "公开 Feed 于 2026-12-04 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 68,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 156,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 1 位",
+          "score": 78,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-07-02T06:33:06-07:00",
+          "updatedAt": "2026-12-04T23:46:32-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-07-02T06:33:06-07:00",
+        "updatedAt": "2026-12-04T23:46:32-08:00",
+        "feedRank": 1
+      }
+    },
+    {
+      "name": "finerd split",
+      "maker": "Jonno Riekwel",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "An AI agent for splitting expenses in your group chat",
+      "signal": "公开 Feed 于 2026-12-04 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 66,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 8 天",
+          "score": 57,
+          "ageDays": 8,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-27T02:48:43-08:00",
+          "updatedAt": "2026-12-04T23:48:31-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-27T02:48:43-08:00",
+        "updatedAt": "2026-12-04T23:48:31-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "SoduWork",
+      "maker": "Zac Zuo",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "AI that works for every role",
+      "signal": "公开 Feed 于 2026-12-04 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 62,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 32,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-03T03:31:14-08:00",
+          "updatedAt": "2026-12-04T23:48:22-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-03T03:31:14-08:00",
+        "updatedAt": "2026-12-04T23:48:22-08:00",
+        "feedRank": 5
+      }
+    },
+    {
+      "name": "Zeniscan",
+      "maker": "Umesh Sethi",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Accessibility risk scan & AI agent readiness, in 5 minutes",
+      "signal": "公开 Feed 于 2026-12-04 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 59,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 8 天",
+          "score": 57,
+          "ageDays": 8,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 7 位",
+          "score": 60,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-27T03:30:36-08:00",
+          "updatedAt": "2026-12-04T23:17:17-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-27T03:30:36-08:00",
+        "updatedAt": "2026-12-04T23:17:17-08:00",
+        "feedRank": 7
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "autoclip",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.8"
+    },
+    {
+      "name": "last30days-skill",
+      "change": "近 3 天有 Release",
+      "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0"
+    },
+    {
+      "name": "TradingAgents",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        },
+        {
+          "label": "heretic",
+          "url": "https://github.com/p-e-w/heretic"
+        },
+        {
+          "label": "awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        },
+        {
+          "label": "autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "autoclip",
+      "source": "GitHub",
+      "why": "+4,676 stars / this week；成熟项目 · 515 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/zhouxiaoka/autoclip"
+    },
+    {
+      "rank": 2,
+      "name": "last30days-skill",
+      "source": "GitHub",
+      "why": "+4,550 stars / this week；成熟项目 · 315 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 autoclip 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "linkLabel": "打开 autoclip"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-05T15:50:28+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-05/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
