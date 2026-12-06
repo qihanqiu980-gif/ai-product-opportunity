@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-06",
+    "weekday": "星期日",
+    "edition": "LIVE · 20261206",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-06 15:37 CST",
+    "capturedAt": "2026-12-06T15:37:47+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“模型与推理”，最高动量来自 Strata。",
+      "emphasis": "模型与推理",
+      "sources": [
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "omlx",
+          "url": "https://github.com/jundot/omlx"
+        },
+        {
+          "label": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，6 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "omlx",
+          "url": "https://github.com/jundot/omlx"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“模型与推理”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "omlx",
+          "url": "https://github.com/jundot/omlx"
+        },
+        {
+          "label": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "6",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "Strata 是当前增长最明显的公开信号。",
+      "evidence": "+804 stars / today",
+      "sources": [
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "infisical",
+          "url": "https://github.com/Infisical/infisical"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 82,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Molmo 3 · PH 发布 2 天。",
+      "sources": [
+        {
+          "label": "Molmo 3",
+          "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+        },
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 88,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 6 个实质更新；最高信号为 Strata · 近 1 天有 Release。",
+      "sources": [
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "infisical",
+          "url": "https://github.com/Infisical/infisical"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕模型与推理的可审计垂直工作流",
+    "thesis": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+    "score": 85,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+804 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Molmo 3 · PH 发布 2 天。",
+      "变化信号：确认 6 个实质更新；最高信号为 Strata · 近 1 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "Strata",
+        "url": "https://github.com/Niko1221/Strata"
+      },
+      {
+        "label": "omlx",
+        "url": "https://github.com/jundot/omlx"
+      },
+      {
+        "label": "llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp"
+      },
+      {
+        "label": "Molmo 3",
+        "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "Strata",
+      "owner": "Niko1221",
+      "category": "模型与推理",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "delta": "GitHub Daily Trending #6，近周期新增 804 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+804 stars / today",
+      "heat": 91,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/Niko1221/Strata",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 72,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+804 stars / today",
+          "score": 100,
+          "rankDaily": 6,
+          "rankWeekly": null,
+          "starsSince": 804,
+          "snapshotStarDelta": null,
+          "totalStars": 52337
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-05T21:13:44Z",
+          "latestRelease": {
+            "name": "Strata 0.2.28",
+            "tag": "v0.2.28",
+            "publishedAt": "2026-12-05T09:01:02Z",
+            "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.28"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-09-24T16:40:20Z",
+        "pushedAt": "2026-12-05T21:13:44Z",
+        "totalStars": 52337,
+        "language": "C++",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "unsloth",
+      "owner": "unslothai",
+      "category": "Agent 技能与工具",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "delta": "GitHub Daily Trending #3，近周期新增 181 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+181 stars / today",
+      "heat": 90,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/unslothai/unsloth",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 1102,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+181 stars / today",
+          "score": 100,
+          "rankDaily": 3,
+          "rankWeekly": null,
+          "starsSince": 181,
+          "snapshotStarDelta": null,
+          "totalStars": 81346
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-06T07:37:25Z",
+          "latestRelease": {
+            "name": "Qwen4 is here!",
+            "tag": "v0.1.929-beta",
+            "publishedAt": "2026-12-04T06:30:35Z",
+            "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2023-11-29T16:50:09Z",
+        "pushedAt": "2026-12-06T07:37:25Z",
+        "totalStars": 81346,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "omlx",
+      "owner": "jundot",
+      "category": "模型与推理",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "delta": "GitHub Daily Trending #2，近周期新增 81 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+81 stars / today",
+      "heat": 87,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/jundot/omlx",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 296,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+81 stars / today",
+          "score": 95,
+          "rankDaily": 2,
+          "rankWeekly": null,
+          "starsSince": 81,
+          "snapshotStarDelta": null,
+          "totalStars": 24558
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-06T07:37:26Z",
+          "latestRelease": {
+            "name": "0.8.5",
+            "tag": "v0.8.5",
+            "publishedAt": "2026-12-04T02:23:23Z",
+            "url": "https://github.com/jundot/omlx/releases/tag/v0.8.5"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-13T14:13:27Z",
+        "pushedAt": "2026-12-06T07:37:26Z",
+        "totalStars": 24558,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "infisical",
+      "owner": "Infisical",
+      "category": "Agent 技能与工具",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "delta": "GitHub Daily Trending #1，近周期新增 499 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+499 stars / today",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Infisical/infisical",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 1584 天",
+          "score": 24,
+          "ageDays": 1584,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+499 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": null,
+          "starsSince": 499,
+          "snapshotStarDelta": 651,
+          "totalStars": 32162
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-06T06:01:17Z",
+          "latestRelease": {
+            "name": "v0.167.23",
+            "tag": "v0.167.23",
+            "publishedAt": "2026-12-04T23:20:13Z",
+            "url": "https://github.com/Infisical/infisical/releases/tag/v0.167.23"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2022-08-05T13:50:00Z",
+        "pushedAt": "2026-12-06T06:01:17Z",
+        "totalStars": 32162,
+        "language": "TypeScript",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "llama.cpp",
+      "owner": "ggml-org",
+      "category": "模型与推理",
+      "description": "LLM inference in C/C++",
+      "delta": "GitHub Daily Trending #7，近周期新增 173 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+173 stars / today",
+      "heat": 78,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 1366 天",
+          "score": 24,
+          "ageDays": 1366,
+          "firstSeenAt": "2026-11-13",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+173 stars / today",
+          "score": 90,
+          "rankDaily": 7,
+          "rankWeekly": null,
+          "starsSince": 173,
+          "snapshotStarDelta": null,
+          "totalStars": 137756
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-06T06:40:06Z",
+          "latestRelease": {
+            "name": "v1.1.1",
+            "tag": "v1.1.1",
+            "publishedAt": "2026-12-04T08:21:49Z",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2023-03-10T18:58:00Z",
+        "pushedAt": "2026-12-06T06:40:06Z",
+        "totalStars": 137756,
+        "language": "C++",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "free-claude-code",
+      "owner": "Alishahryar1",
+      "category": "浏览器 Agent",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "delta": "GitHub Daily Trending #10，近周期新增 397 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+397 stars / today",
+      "heat": 78,
+      "opportunity": "围绕单一高频网页流程增加权限边界、失败恢复与人工接管。",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 311 天",
+          "score": 24,
+          "ageDays": 311,
+          "firstSeenAt": "2026-11-13",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+397 stars / today",
+          "score": 91,
+          "rankDaily": 10,
+          "rankWeekly": null,
+          "starsSince": 397,
+          "snapshotStarDelta": null,
+          "totalStars": 77517
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 3 天有 Release",
+          "score": 80,
+          "material": true,
+          "pushedAt": "2026-12-06T02:59:06Z",
+          "latestRelease": {
+            "name": "v6.19.71",
+            "tag": "v6.19.71",
+            "publishedAt": "2026-12-03T11:14:57Z",
+            "url": "https://github.com/Alishahryar1/free-claude-code/releases/tag/v6.19.71"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-01-28T19:02:30Z",
+        "pushedAt": "2026-12-06T02:59:06Z",
+        "totalStars": 77517,
+        "language": "Python",
+        "license": "NOASSERTION"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Hannes Free Music Tools",
+      "maker": "Hannes Wan",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "8 instant Rust-WASM browser music tools",
+      "signal": "公开 Feed 于 2026-12-05 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 66,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 7 天",
+          "score": 57,
+          "ageDays": 7,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-29T00:56:33-08:00",
+          "updatedAt": "2026-12-05T23:08:50-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-29T00:56:33-08:00",
+        "updatedAt": "2026-12-05T23:08:50-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "Molmo 3",
+      "maker": "Zac Zuo",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Open 4B/8B vision-language models with 3D grounding",
+      "signal": "公开 Feed 于 2026-12-05 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 70,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 4 位",
+          "score": 69,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-03T22:31:39-08:00",
+          "updatedAt": "2026-12-05T23:08:36-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-03T22:31:39-08:00",
+        "updatedAt": "2026-12-05T23:08:36-08:00",
+        "feedRank": 4
+      }
+    },
+    {
+      "name": "SHOTCOUNT",
+      "maker": "Steven Jenkins",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "AI that counts every basketball shot, live, from your phone",
+      "signal": "公开 Feed 于 2026-12-05 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 53,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 7 天",
+          "score": 57,
+          "ageDays": 7,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 11 位",
+          "score": 48,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-29T06:37:51-08:00",
+          "updatedAt": "2026-12-05T23:08:54-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-29T06:37:51-08:00",
+        "updatedAt": "2026-12-05T23:08:54-08:00",
+        "feedRank": 11
+      }
+    },
+    {
+      "name": "Wispr Flow Canto-2",
+      "maker": "Rohan Chaubey",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+      "signal": "公开 Feed 于 2026-12-05 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 45,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/wisprflow",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 11 天",
+          "score": 54,
+          "ageDays": 11,
+          "firstSeenAt": "2026-11-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 16 位",
+          "score": 33,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-24T11:13:18-08:00",
+          "updatedAt": "2026-12-05T23:36:42-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-24T11:13:18-08:00",
+        "updatedAt": "2026-12-05T23:36:42-08:00",
+        "feedRank": 16
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "Strata",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.28"
+    },
+    {
+      "name": "unsloth",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta"
+    },
+    {
+      "name": "omlx",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/jundot/omlx/releases/tag/v0.8.5"
+    },
+    {
+      "name": "infisical",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/Infisical/infisical/releases/tag/v0.167.23"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的模型与推理产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "omlx",
+          "url": "https://github.com/jundot/omlx"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Molmo 3",
+          "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+        },
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "label": "infisical",
+          "url": "https://github.com/Infisical/infisical"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "Strata",
+      "source": "GitHub",
+      "why": "+804 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "rank": 2,
+      "name": "unsloth",
+      "source": "GitHub",
+      "why": "+181 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/unslothai/unsloth"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 Strata 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/Niko1221/Strata",
+      "linkLabel": "打开 Strata"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-06T15:37:47+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-06/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
