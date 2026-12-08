@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-08",
+    "weekday": "星期二",
+    "edition": "LIVE · 20261208",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-08 18:57 CST",
+    "capturedAt": "2026-12-08T18:57:41+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 magnitude。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        },
+        {
+          "label": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，8 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        },
+        {
+          "label": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "8",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "chrome-devtools-mcp 是当前增长最明显的公开信号。",
+      "evidence": "+432 stars / today",
+      "sources": [
+        {
+          "label": "chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 92,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Callhome by Casco · PH 发布 0 天。",
+      "sources": [
+        {
+          "label": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco"
+        },
+        {
+          "label": "Suncly for Agent Tool Assurance",
+          "url": "https://www.producthunt.com/products/suncly"
+        },
+        {
+          "label": "Yarkr",
+          "url": "https://www.producthunt.com/products/yarkr"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 8 个实质更新；最高信号为 magnitude · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 86,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+432 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Callhome by Casco · PH 发布 0 天。",
+      "变化信号：确认 8 个实质更新；最高信号为 magnitude · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "ruflo",
+        "url": "https://github.com/ruvnet/ruflo"
+      },
+      {
+        "label": "ai-engineering-from-scratch",
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+      },
+      {
+        "label": "Callhome by Casco",
+        "url": "https://www.producthunt.com/products/callhome-by-casco"
+      },
+      {
+        "label": "chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "magnitude",
+      "owner": "magnitudedev",
+      "category": "模型与推理",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "delta": "GitHub Daily Trending #11，近周期新增 1,026 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,026 stars / today",
+      "heat": 90,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 179,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,026 stars / today",
+          "score": 98,
+          "rankDaily": 11,
+          "rankWeekly": 7,
+          "starsSince": 1026,
+          "snapshotStarDelta": null,
+          "totalStars": 12342
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-08T09:44:49Z",
+          "latestRelease": {
+            "name": "@magnitudedev/cli@0.3.20",
+            "tag": "@magnitudedev/cli@0.3.20",
+            "publishedAt": "2026-12-08T00:19:53Z",
+            "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.20"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-06-12T09:06:26Z",
+        "pushedAt": "2026-12-08T09:44:49Z",
+        "totalStars": 12342,
+        "language": "Rust",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "ruflo",
+      "owner": "ruvnet",
+      "category": "Agent 技能与工具",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "delta": "GitHub Daily Trending #4，近周期新增 135 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+135 stars / today",
+      "heat": 88,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/ruvnet/ruflo",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 553,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+135 stars / today",
+          "score": 95,
+          "rankDaily": 4,
+          "rankWeekly": null,
+          "starsSince": 135,
+          "snapshotStarDelta": null,
+          "totalStars": 83163
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-08T07:38:02Z",
+          "latestRelease": {
+            "name": "v3.85.0 — Google Antigravity CLI setup, strict guardrail works",
+            "tag": "v3.85.0",
+            "publishedAt": "2026-12-07T18:12:32Z",
+            "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.85.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-06-02T21:24:20Z",
+        "pushedAt": "2026-12-08T07:38:02Z",
+        "totalStars": 83163,
+        "language": "TypeScript",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "ai-engineering-from-scratch",
+      "owner": "rohitg00",
+      "category": "Agent 技能与工具",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "delta": "GitHub Daily Trending #7，近周期新增 219 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+219 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 264,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+219 stars / today",
+          "score": 93,
+          "rankDaily": 7,
+          "rankWeekly": null,
+          "starsSince": 219,
+          "snapshotStarDelta": null,
+          "totalStars": 82118
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-08T10:31:44Z",
+          "latestRelease": {
+            "name": "Edition 2026.12.1: SGLang 1.0, Trace Replay and Agent-Ready Pages",
+            "tag": "v2026.12.1",
+            "publishedAt": "2026-12-06T20:35:05Z",
+            "url": "https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-03-18T18:38:02Z",
+        "pushedAt": "2026-12-08T10:31:44Z",
+        "totalStars": 82118,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "category": "Agent 技能与工具",
+      "description": "Chrome DevTools for coding agents",
+      "delta": "GitHub Daily Trending #1，近周期新增 432 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+432 stars / today",
+      "heat": 81,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 453 天",
+          "score": 24,
+          "ageDays": 453,
+          "firstSeenAt": "2026-11-14",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+432 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": null,
+          "starsSince": 432,
+          "snapshotStarDelta": 458,
+          "totalStars": 61964
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 6 天有 Release",
+          "score": 68,
+          "material": true,
+          "pushedAt": "2026-12-07T16:16:41Z",
+          "latestRelease": {
+            "name": "chrome-devtools-mcp: v1.15.0",
+            "tag": "chrome-devtools-mcp-v1.15.0",
+            "publishedAt": "2026-12-02T12:51:36Z",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-09-11T10:39:55Z",
+        "pushedAt": "2026-12-07T16:16:41Z",
+        "totalStars": 61964,
+        "language": "TypeScript",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "unsloth",
+      "owner": "unslothai",
+      "category": "Agent 技能与工具",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "delta": "GitHub Daily Trending #13，近周期新增 483 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+483 stars / today",
+      "heat": 77,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/unslothai/unsloth",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 1104 天",
+          "score": 24,
+          "ageDays": 1104,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+483 stars / today",
+          "score": 87,
+          "rankDaily": 13,
+          "rankWeekly": null,
+          "starsSince": 483,
+          "snapshotStarDelta": 519,
+          "totalStars": 82339
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-08T10:54:37Z",
+          "latestRelease": {
+            "name": "Qwen4 Optims + GGUF Training",
+            "tag": "v0.1.930-beta",
+            "publishedAt": "2026-12-07T13:00:03Z",
+            "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2023-11-29T16:50:09Z",
+        "pushedAt": "2026-12-08T10:54:37Z",
+        "totalStars": 82339,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "basalt",
+      "owner": "jesdga95",
+      "category": "模型与推理",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "delta": "GitHub Daily Trending #17，近周期新增 523 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+523 stars / today",
+      "heat": 76,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/jesdga95/basalt",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 62 天",
+          "score": 24,
+          "ageDays": 62,
+          "firstSeenAt": "2026-12-07",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+523 stars / today",
+          "score": 85,
+          "rankDaily": 17,
+          "rankWeekly": 4,
+          "starsSince": 523,
+          "snapshotStarDelta": 693,
+          "totalStars": 4335
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-08T10:56:45Z",
+          "latestRelease": {
+            "name": "Basalt 0.7.1",
+            "tag": "v0.7.1",
+            "publishedAt": "2026-12-06T23:45:26Z",
+            "url": "https://github.com/jesdga95/basalt/releases/tag/v0.7.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-10-06T22:17:02Z",
+        "pushedAt": "2026-12-08T10:56:45Z",
+        "totalStars": 4335,
+        "language": "C++",
+        "license": "MIT"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Callhome by Casco",
+      "maker": "Eleanor Sigel",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Test webhooks without leaving your coding agent",
+      "signal": "公开 Feed 于 2026-12-08 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/callhome-by-casco",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 0 天",
+          "score": 92,
+          "ageDays": 0,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 1 位",
+          "score": 78,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日发布",
+          "score": 92,
+          "material": true,
+          "publishedAt": "2026-12-07T12:25:43-08:00",
+          "updatedAt": "2026-12-08T02:53:41-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-07T12:25:43-08:00",
+        "updatedAt": "2026-12-08T02:53:41-08:00",
+        "feedRank": 1
+      }
+    },
+    {
+      "name": "Suncly for Agent Tool Assurance",
+      "maker": "Kasper Muutra",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Verify how your MCP tools actually behave",
+      "signal": "公开 Feed 于 2026-12-08 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 77,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/suncly",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 0 天",
+          "score": 92,
+          "ageDays": 0,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 7 位",
+          "score": 60,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日发布",
+          "score": 92,
+          "material": true,
+          "publishedAt": "2026-12-07T08:56:55-08:00",
+          "updatedAt": "2026-12-08T02:43:50-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-07T08:56:55-08:00",
+        "updatedAt": "2026-12-08T02:43:50-08:00",
+        "feedRank": 7
+      }
+    },
+    {
+      "name": "Yarkr",
+      "maker": "VD",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Explore 469k+ pieces of know-how, written down for AI",
+      "signal": "公开 Feed 于 2026-12-08 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 65,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/yarkr",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 9 位",
+          "score": 54,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-07T00:56:22-08:00",
+          "updatedAt": "2026-12-08T02:38:16-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-07T00:56:22-08:00",
+        "updatedAt": "2026-12-08T02:38:16-08:00",
+        "feedRank": 9
+      }
+    },
+    {
+      "name": "Evals by Agnost AI",
+      "maker": "Garry Tan",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Self-maintaining evals for your AI agents",
+      "signal": "公开 Feed 于 2026-12-08 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 60,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/agnost-ai",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 12 位",
+          "score": 45,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-07T02:34:10-08:00",
+          "updatedAt": "2026-12-08T02:56:14-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-07T02:34:10-08:00",
+        "updatedAt": "2026-12-08T02:56:14-08:00",
+        "feedRank": 12
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "magnitude",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.20"
+    },
+    {
+      "name": "ruflo",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.85.0"
+    },
+    {
+      "name": "ai-engineering-from-scratch",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1"
+    },
+    {
+      "name": "Callhome by Casco",
+      "change": "今日发布",
+      "url": "https://www.producthunt.com/products/callhome-by-casco"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco"
+        },
+        {
+          "label": "Suncly for Agent Tool Assurance",
+          "url": "https://www.producthunt.com/products/suncly"
+        },
+        {
+          "label": "Yarkr",
+          "url": "https://www.producthunt.com/products/yarkr"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "Callhome by Casco",
+          "url": "https://www.producthunt.com/products/callhome-by-casco"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "magnitude",
+      "source": "GitHub",
+      "why": "+1,026 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "rank": 2,
+      "name": "ruflo",
+      "source": "GitHub",
+      "why": "+135 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/ruvnet/ruflo"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 magnitude 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "linkLabel": "打开 magnitude"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-08T18:57:41+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-08/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
