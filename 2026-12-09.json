@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-09",
+    "weekday": "星期三",
+    "edition": "LIVE · 20261209",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-09 19:27 CST",
+    "capturedAt": "2026-12-09T19:27:24+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 locally-uncensored。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，6 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "6",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "magnitude 是当前增长最明显的公开信号。",
+      "evidence": "+1,585 stars / today",
+      "sources": [
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "label": "unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 77,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Nekomi · PH 发布 3 天。",
+      "sources": [
+        {
+          "label": "Nekomi",
+          "url": "https://www.producthunt.com/products/nekomi"
+        },
+        {
+          "label": "Amnify",
+          "url": "https://www.producthunt.com/products/amnify"
+        },
+        {
+          "label": "Bothy",
+          "url": "https://www.producthunt.com/products/bothy"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 6 个实质更新；最高信号为 locally-uncensored · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 87,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+1,585 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Nekomi · PH 发布 3 天。",
+      "变化信号：确认 6 个实质更新；最高信号为 locally-uncensored · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "locally-uncensored",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+      },
+      {
+        "label": "ruflo",
+        "url": "https://github.com/ruvnet/ruflo"
+      },
+      {
+        "label": "unsloth",
+        "url": "https://github.com/unslothai/unsloth"
+      },
+      {
+        "label": "hindsight",
+        "url": "https://github.com/hindsightai/hindsight"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "category": "Agent 技能与工具",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "delta": "GitHub Daily Trending #8，近周期新增 463 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+463 stars / today",
+      "heat": 90,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 259,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+463 stars / today",
+          "score": 97,
+          "rankDaily": 8,
+          "rankWeekly": null,
+          "starsSince": 463,
+          "snapshotStarDelta": null,
+          "totalStars": 5721
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-09T01:36:09Z",
+          "latestRelease": {
+            "name": "Locally Uncensored 3.1.6",
+            "tag": "v3.1.6",
+            "publishedAt": "2026-12-08T18:47:19Z",
+            "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/tag/v3.1.6"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-03-24T21:52:47Z",
+        "pushedAt": "2026-12-09T01:36:09Z",
+        "totalStars": 5721,
+        "language": "TypeScript",
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "name": "magnitude",
+      "owner": "magnitudedev",
+      "category": "模型与推理",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "delta": "GitHub Daily Trending #2，近周期新增 1,585 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,585 stars / today",
+      "heat": 86,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 180 天",
+          "score": 24,
+          "ageDays": 180,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,585 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": 3,
+          "starsSince": 1585,
+          "snapshotStarDelta": 1608,
+          "totalStars": 13950
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-09T09:48:40Z",
+          "latestRelease": {
+            "name": "@magnitudedev/cli@0.3.23",
+            "tag": "@magnitudedev/cli@0.3.23",
+            "publishedAt": "2026-12-09T09:48:41Z",
+            "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.23"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-06-12T09:06:26Z",
+        "pushedAt": "2026-12-09T09:48:40Z",
+        "totalStars": 13950,
+        "language": "Rust",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "ruflo",
+      "owner": "ruvnet",
+      "category": "Agent 技能与工具",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "delta": "GitHub Daily Trending #6，近周期新增 470 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+470 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/ruvnet/ruflo",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 554 天",
+          "score": 24,
+          "ageDays": 554,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+470 stars / today",
+          "score": 100,
+          "rankDaily": 6,
+          "rankWeekly": null,
+          "starsSince": 470,
+          "snapshotStarDelta": 453,
+          "totalStars": 83616
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-09T07:28:43Z",
+          "latestRelease": {
+            "name": "v3.85.1 — memory cleanup --older-than, workflow_status fix, optional prompt translation",
+            "tag": "v3.85.1",
+            "publishedAt": "2026-12-08T17:07:55Z",
+            "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.85.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-06-02T21:24:20Z",
+        "pushedAt": "2026-12-09T07:28:43Z",
+        "totalStars": 83616,
+        "language": "TypeScript",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "unsloth",
+      "owner": "unslothai",
+      "category": "Agent 技能与工具",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "delta": "GitHub Daily Trending #4，近周期新增 344 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+344 stars / today",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/unslothai/unsloth",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 1105 天",
+          "score": 24,
+          "ageDays": 1105,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+344 stars / today",
+          "score": 100,
+          "rankDaily": 4,
+          "rankWeekly": null,
+          "starsSince": 344,
+          "snapshotStarDelta": 332,
+          "totalStars": 82671
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-09T11:26:12Z",
+          "latestRelease": {
+            "name": "Qwen4 MTP Update",
+            "tag": "v0.1.931-beta",
+            "publishedAt": "2026-12-08T13:39:45Z",
+            "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2023-11-29T16:50:09Z",
+        "pushedAt": "2026-12-09T11:26:12Z",
+        "totalStars": 82671,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "hindsight",
+      "owner": "hindsightai",
+      "category": "Agent 技能与工具",
+      "description": "Hindsight: Agent Memory That Learns",
+      "delta": "GitHub Daily Trending #5，近周期新增 1,563 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,563 stars / today",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/hindsightai/hindsight",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 405,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,563 stars / today",
+          "score": 100,
+          "rankDaily": 5,
+          "rankWeekly": null,
+          "starsSince": 1563,
+          "snapshotStarDelta": null,
+          "totalStars": 66928
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 7 天有 Release",
+          "score": 64,
+          "material": true,
+          "pushedAt": "2026-12-09T11:19:39Z",
+          "latestRelease": {
+            "name": "v1.3.1",
+            "tag": "v1.3.1",
+            "publishedAt": "2026-12-02T14:51:08Z",
+            "url": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-10-30T11:49:48Z",
+        "pushedAt": "2026-12-09T11:19:39Z",
+        "totalStars": 66928,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "LangBot",
+      "owner": "langbot-app",
+      "category": "Agent 技能与工具",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "delta": "GitHub Daily Trending #9，近周期新增 282 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+282 stars / today",
+      "heat": 84,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/langbot-app/LangBot",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 1463,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+282 stars / today",
+          "score": 90,
+          "rankDaily": 9,
+          "rankWeekly": null,
+          "starsSince": 282,
+          "snapshotStarDelta": null,
+          "totalStars": 20255
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-09T07:15:35Z",
+          "latestRelease": {
+            "name": "LangBot v4.12.1",
+            "tag": "v4.12.1",
+            "publishedAt": "2026-12-08T12:36:15Z",
+            "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2022-12-07T08:48:02Z",
+        "pushedAt": "2026-12-09T07:15:35Z",
+        "totalStars": 20255,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Haiva Companion",
+      "maker": "Saldin Samuel",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Your private AI companion, even offline",
+      "signal": "公开 Feed 于 2026-12-09 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 69,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/haiva",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 6 天",
+          "score": 62,
+          "ageDays": 6,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 1 位",
+          "score": 78,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-02T22:56:10-08:00",
+          "updatedAt": "2026-12-09T03:26:30-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-02T22:56:10-08:00",
+        "updatedAt": "2026-12-09T03:26:30-08:00",
+        "feedRank": 1
+      }
+    },
+    {
+      "name": "Bothy",
+      "maker": "Stephen Mcnamara",
+      "category": "浏览器 Agent",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "The private browser that hides your real email address",
+      "signal": "公开 Feed 于 2026-12-09 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 70,
+      "opportunity": "围绕单一高频网页流程增加权限边界、失败恢复与人工接管。",
+      "url": "https://www.producthunt.com/products/bothy",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 4 天",
+          "score": 72,
+          "ageDays": 4,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-04T13:33:39-08:00",
+          "updatedAt": "2026-12-09T03:08:38-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-04T13:33:39-08:00",
+        "updatedAt": "2026-12-09T03:08:38-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "Nekomi",
+      "maker": "Ray Teoh",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Mixed-language AI subtitles on web, Premiere & Resolve",
+      "signal": "公开 Feed 于 2026-12-09 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 69,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/nekomi",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 3 天",
+          "score": 77,
+          "ageDays": 3,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 4 位",
+          "score": 69,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-05T22:29:38-08:00",
+          "updatedAt": "2026-12-09T03:23:22-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-05T22:29:38-08:00",
+        "updatedAt": "2026-12-09T03:23:22-08:00",
+        "feedRank": 4
+      }
+    },
+    {
+      "name": "Amnify",
+      "maker": "Vahid Gharavi",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "AI agents that find security issues and fix them via PRs",
+      "signal": "公开 Feed 于 2026-12-09 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 68,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/amnify",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 3 天",
+          "score": 77,
+          "ageDays": 3,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-06T02:09:33-08:00",
+          "updatedAt": "2026-12-09T03:04:57-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-06T02:09:33-08:00",
+        "updatedAt": "2026-12-09T03:04:57-08:00",
+        "feedRank": 5
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "locally-uncensored",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/tag/v3.1.6"
+    },
+    {
+      "name": "magnitude",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.23"
+    },
+    {
+      "name": "ruflo",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.85.1"
+    },
+    {
+      "name": "unsloth",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Nekomi",
+          "url": "https://www.producthunt.com/products/nekomi"
+        },
+        {
+          "label": "Amnify",
+          "url": "https://www.producthunt.com/products/amnify"
+        },
+        {
+          "label": "Bothy",
+          "url": "https://www.producthunt.com/products/bothy"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "locally-uncensored",
+      "source": "GitHub",
+      "why": "+463 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "rank": 2,
+      "name": "magnitude",
+      "source": "GitHub",
+      "why": "+1,585 stars / today；成熟项目 · 180 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/magnitudedev/magnitude"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 locally-uncensored 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "linkLabel": "打开 locally-uncensored"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-09T19:27:24+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-09/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
