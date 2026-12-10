@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-10",
+    "weekday": "星期四",
+    "edition": "LIVE · 20261210",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-10 22:29 CST",
+    "capturedAt": "2026-12-10T22:29:46+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 hermes-agent。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "label": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，7 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "label": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "7",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "hermes-agent 是当前增长最明显的公开信号。",
+      "evidence": "+376 stars / today",
+      "sources": [
+        {
+          "label": "hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 92,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：AI Search Console by Writesonic · PH 发布 0 天。",
+      "sources": [
+        {
+          "label": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2"
+        },
+        {
+          "label": "Bond",
+          "url": "https://www.producthunt.com/products/bond-12"
+        },
+        {
+          "label": "Crew Chief",
+          "url": "https://www.producthunt.com/products/crew-chief-2"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 7 个实质更新；最高信号为 magnitude · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "label": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 87,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+376 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：AI Search Console by Writesonic · PH 发布 0 天。",
+      "变化信号：确认 7 个实质更新；最高信号为 magnitude · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      {
+        "label": "context-mode",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "label": "LangBot",
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      {
+        "label": "locally-uncensored",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "category": "Agent 技能与工具",
+      "description": "The agent that grows with you",
+      "delta": "GitHub Daily Trending #5，近周期新增 376 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+376 stars / today",
+      "heat": 90,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 505,
+          "firstSeenAt": "2026-12-10",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+376 stars / today",
+          "score": 100,
+          "rankDaily": 5,
+          "rankWeekly": null,
+          "starsSince": 376,
+          "snapshotStarDelta": null,
+          "totalStars": 269957
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-10T14:29:40Z",
+          "latestRelease": {
+            "name": "Hermes Agent v1.0.0 — The Olympus Release",
+            "tag": "v1.0.0",
+            "publishedAt": "2026-12-08T12:23:18Z",
+            "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-07-22T22:22:28Z",
+        "pushedAt": "2026-12-10T14:29:40Z",
+        "totalStars": 269957,
+        "language": "Python",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "magnitude",
+      "owner": "magnitudedev",
+      "category": "模型与推理",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "delta": "GitHub Daily Trending #2，近周期新增 1,750 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,750 stars / today",
+      "heat": 86,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 181 天",
+          "score": 24,
+          "ageDays": 181,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,750 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": 2,
+          "starsSince": 1750,
+          "snapshotStarDelta": 1913,
+          "totalStars": 15863
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-10T08:00:23Z",
+          "latestRelease": {
+            "name": "@magnitudedev/cli@0.3.25",
+            "tag": "@magnitudedev/cli@0.3.25",
+            "publishedAt": "2026-12-10T06:48:34Z",
+            "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.25"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-06-12T09:06:26Z",
+        "pushedAt": "2026-12-10T08:00:23Z",
+        "totalStars": 15863,
+        "language": "Rust",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "context-mode",
+      "owner": "mksglu",
+      "category": "Agent 技能与工具",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "delta": "GitHub Daily Trending #3，近周期新增 438 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+438 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mksglu/context-mode",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 290 天",
+          "score": 24,
+          "ageDays": 290,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+438 stars / today",
+          "score": 100,
+          "rankDaily": 3,
+          "rankWeekly": null,
+          "starsSince": 438,
+          "snapshotStarDelta": 498,
+          "totalStars": 35705
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-10T12:02:11Z",
+          "latestRelease": {
+            "name": "v2.2.12",
+            "tag": "v2.2.12",
+            "publishedAt": "2026-12-10T11:28:12Z",
+            "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-23T05:56:28Z",
+        "pushedAt": "2026-12-10T12:02:11Z",
+        "totalStars": 35705,
+        "language": "JavaScript",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "basalt",
+      "owner": "jesdga95",
+      "category": "模型与推理",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "delta": "GitHub Weekly Trending #3",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+2,308 stars / this week",
+      "heat": 85,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/jesdga95/basalt",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 64 天",
+          "score": 24,
+          "ageDays": 64,
+          "firstSeenAt": "2026-12-07",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+2,308 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 3,
+          "starsSince": 2308,
+          "snapshotStarDelta": 639,
+          "totalStars": 5496
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-10T13:53:17Z",
+          "latestRelease": {
+            "name": "Basalt 0.7.2",
+            "tag": "v0.7.2",
+            "publishedAt": "2026-12-09T03:27:06Z",
+            "url": "https://github.com/jesdga95/basalt/releases/tag/v0.7.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-10-06T22:17:02Z",
+        "pushedAt": "2026-12-10T13:53:17Z",
+        "totalStars": 5496,
+        "language": "C++",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "LangBot",
+      "owner": "langbot-app",
+      "category": "Agent 技能与工具",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "delta": "GitHub Daily Trending #1，近周期新增 845 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+845 stars / today",
+      "heat": 84,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/langbot-app/LangBot",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 1464 天",
+          "score": 24,
+          "ageDays": 1464,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+845 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": 19,
+          "starsSince": 845,
+          "snapshotStarDelta": 1026,
+          "totalStars": 21281
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-10T14:21:55Z",
+          "latestRelease": {
+            "name": "LangBot v4.12.1",
+            "tag": "v4.12.1",
+            "publishedAt": "2026-12-08T12:36:15Z",
+            "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2022-12-07T08:48:02Z",
+        "pushedAt": "2026-12-10T14:21:55Z",
+        "totalStars": 21281,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "category": "Agent 技能与工具",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "delta": "GitHub Daily Trending #12，近周期新增 1,094 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,094 stars / today",
+      "heat": 83,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 260 天",
+          "score": 24,
+          "ageDays": 260,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,094 stars / today",
+          "score": 96,
+          "rankDaily": 12,
+          "rankWeekly": null,
+          "starsSince": 1094,
+          "snapshotStarDelta": 1209,
+          "totalStars": 6930
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-09T01:36:09Z",
+          "latestRelease": {
+            "name": "Locally Uncensored 3.1.6",
+            "tag": "v3.1.6",
+            "publishedAt": "2026-12-08T18:47:19Z",
+            "url": "https://github.com/PurpleDoubleD/locally-uncensored/releases/tag/v3.1.6"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-03-24T21:52:47Z",
+        "pushedAt": "2026-12-09T01:36:09Z",
+        "totalStars": 6930,
+        "language": "TypeScript",
+        "license": "AGPL-3.0"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Bond",
+      "maker": "Garry Tan",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "The AI manager for your work",
+      "signal": "公开 Feed 于 2026-12-10 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 75,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/bond-12",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-10",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-08T19:00:50-08:00",
+          "updatedAt": "2026-12-10T06:26:18-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-08T19:00:50-08:00",
+        "updatedAt": "2026-12-10T06:26:18-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "AI Search Console by Writesonic",
+      "maker": "Samanyou Garg",
+      "category": "知识与记忆",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Search Console for ChatGPT: from mention to conversion",
+      "signal": "公开 Feed 于 2026-12-10 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 82,
+      "opportunity": "让用户能够查看、修正、授权和删除长期记忆，而不只是提升召回率。",
+      "url": "https://www.producthunt.com/products/writesonic-2",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 0 天",
+          "score": 92,
+          "ageDays": 0,
+          "firstSeenAt": "2026-12-10",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 3 位",
+          "score": 72,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日发布",
+          "score": 92,
+          "material": true,
+          "publishedAt": "2026-12-09T22:01:27-08:00",
+          "updatedAt": "2026-12-10T06:29:19-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-09T22:01:27-08:00",
+        "updatedAt": "2026-12-10T06:29:19-08:00",
+        "feedRank": 3
+      }
+    },
+    {
+      "name": "Crew Chief",
+      "maker": "Vikram Menon",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Claude Code as a manager that picks the best model per task",
+      "signal": "公开 Feed 于 2026-12-10 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 72,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/crew-chief-2",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-10",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 4 位",
+          "score": 69,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-08T23:11:37-08:00",
+          "updatedAt": "2026-12-10T06:29:30-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-08T23:11:37-08:00",
+        "updatedAt": "2026-12-10T06:29:30-08:00",
+        "feedRank": 4
+      }
+    },
+    {
+      "name": "Dotmail by OpenAI",
+      "maker": "Kate Ramakaieva",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Give your ChatGPT agent its own email address",
+      "signal": "公开 Feed 于 2026-12-10 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 71,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/openai",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-11-15",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-09T02:31:35-08:00",
+          "updatedAt": "2026-12-10T06:20:08-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-09T02:31:35-08:00",
+        "updatedAt": "2026-12-10T06:20:08-08:00",
+        "feedRank": 5
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "hermes-agent",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+    },
+    {
+      "name": "magnitude",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.25"
+    },
+    {
+      "name": "context-mode",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12"
+    },
+    {
+      "name": "basalt",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/jesdga95/basalt/releases/tag/v0.7.2"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2"
+        },
+        {
+          "label": "Bond",
+          "url": "https://www.producthunt.com/products/bond-12"
+        },
+        {
+          "label": "Crew Chief",
+          "url": "https://www.producthunt.com/products/crew-chief-2"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "label": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "hermes-agent",
+      "source": "GitHub",
+      "why": "+376 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 2,
+      "name": "magnitude",
+      "source": "GitHub",
+      "why": "+1,750 stars / today；成熟项目 · 181 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/magnitudedev/magnitude"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 hermes-agent 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "linkLabel": "打开 hermes-agent"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-10T22:29:46+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-10/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
