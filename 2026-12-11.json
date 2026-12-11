@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-11",
+    "weekday": "星期五",
+    "edition": "LIVE · 20261211",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-11 23:11 CST",
+    "capturedAt": "2026-12-11T23:10:53+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 khazix-skills。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills"
+        },
+        {
+          "label": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，6 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills"
+        },
+        {
+          "label": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills"
+        },
+        {
+          "label": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "6",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "hindsight 是当前增长最明显的公开信号。",
+      "evidence": "+1,288 stars / today",
+      "sources": [
+        {
+          "label": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "label": "LangBot",
+          "url": "https://github.com/langbot-app/LangBot"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 92,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Exa 3.1 · PH 发布 0 天。",
+      "sources": [
+        {
+          "label": "Exa 3.1",
+          "url": "https://www.producthunt.com/products/exa-ai"
+        },
+        {
+          "label": "frugl",
+          "url": "https://www.producthunt.com/products/frugl-3"
+        },
+        {
+          "label": "Koyal TTS by Plivo",
+          "url": "https://www.producthunt.com/products/plivo"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 6 个实质更新；最高信号为 hindsight · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "Exa 3.1",
+          "url": "https://www.producthunt.com/products/exa-ai"
+        },
+        {
+          "label": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 86,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+1,288 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Exa 3.1 · PH 发布 0 天。",
+      "变化信号：确认 6 个实质更新；最高信号为 hindsight · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "khazix-skills",
+        "url": "https://github.com/KKKKhazix/khazix-skills"
+      },
+      {
+        "label": "hindsight",
+        "url": "https://github.com/hindsightai/hindsight"
+      },
+      {
+        "label": "context-mode",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "label": "LangBot",
+        "url": "https://github.com/langbot-app/LangBot"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "khazix-skills",
+      "owner": "KKKKhazix",
+      "category": "Agent 技能与工具",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "delta": "GitHub Daily Trending #5，近周期新增 175 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+175 stars / today",
+      "heat": 88,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 249,
+          "firstSeenAt": "2026-12-11",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+175 stars / today",
+          "score": 95,
+          "rankDaily": 5,
+          "rankWeekly": null,
+          "starsSince": 175,
+          "snapshotStarDelta": null,
+          "totalStars": 23369
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-09T21:52:01Z",
+          "latestRelease": {
+            "name": "v1.4.3",
+            "tag": "v1.4.3",
+            "publishedAt": "2026-12-09T21:43:54Z",
+            "url": "https://github.com/KKKKhazix/khazix-skills/releases/tag/v1.4.3"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-04-06T07:37:02Z",
+        "pushedAt": "2026-12-09T21:52:01Z",
+        "totalStars": 23369,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "hindsight",
+      "owner": "hindsightai",
+      "category": "Agent 技能与工具",
+      "description": "Hindsight: Agent Memory That Learns",
+      "delta": "GitHub Daily Trending #6，近周期新增 1,288 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,288 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/hindsightai/hindsight",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 407 天",
+          "score": 24,
+          "ageDays": 407,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,288 stars / today",
+          "score": 100,
+          "rankDaily": 6,
+          "rankWeekly": null,
+          "starsSince": 1288,
+          "snapshotStarDelta": 1231,
+          "totalStars": 70447
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-11T14:58:09Z",
+          "latestRelease": {
+            "name": "v1.3.2",
+            "tag": "v1.3.2",
+            "publishedAt": "2026-12-10T17:25:53Z",
+            "url": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-10-30T11:49:48Z",
+        "pushedAt": "2026-12-11T14:58:09Z",
+        "totalStars": 70447,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "context-mode",
+      "owner": "mksglu",
+      "category": "Agent 技能与工具",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "delta": "GitHub Daily Trending #1，近周期新增 469 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+469 stars / today",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mksglu/context-mode",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 291 天",
+          "score": 24,
+          "ageDays": 291,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+469 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": null,
+          "starsSince": 469,
+          "snapshotStarDelta": 609,
+          "totalStars": 36314
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-11T03:32:43Z",
+          "latestRelease": {
+            "name": "v2.2.12",
+            "tag": "v2.2.12",
+            "publishedAt": "2026-12-10T11:28:12Z",
+            "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-23T05:56:28Z",
+        "pushedAt": "2026-12-11T03:32:43Z",
+        "totalStars": 36314,
+        "language": "JavaScript",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "LangBot",
+      "owner": "langbot-app",
+      "category": "Agent 技能与工具",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "delta": "GitHub Daily Trending #3，近周期新增 1,555 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,555 stars / today",
+      "heat": 83,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/langbot-app/LangBot",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 1465 天",
+          "score": 24,
+          "ageDays": 1465,
+          "firstSeenAt": "2026-12-09",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,555 stars / today",
+          "score": 100,
+          "rankDaily": 3,
+          "rankWeekly": 10,
+          "starsSince": 1555,
+          "snapshotStarDelta": 1454,
+          "totalStars": 22735
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 3 天有 Release",
+          "score": 80,
+          "material": true,
+          "pushedAt": "2026-12-11T14:36:28Z",
+          "latestRelease": {
+            "name": "LangBot v4.12.1",
+            "tag": "v4.12.1",
+            "publishedAt": "2026-12-08T12:36:15Z",
+            "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2022-12-07T08:48:02Z",
+        "pushedAt": "2026-12-11T14:36:28Z",
+        "totalStars": 22735,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "worldmonitor",
+      "owner": "koala73",
+      "category": "Agent 技能与工具",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "delta": "GitHub Daily Trending #4，近周期新增 673 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+673 stars / today",
+      "heat": 83,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 336 天",
+          "score": 24,
+          "ageDays": 336,
+          "firstSeenAt": "2026-12-10",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+673 stars / today",
+          "score": 100,
+          "rankDaily": 4,
+          "rankWeekly": null,
+          "starsSince": 673,
+          "snapshotStarDelta": 666,
+          "totalStars": 92731
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 4 天有 Release",
+          "score": 76,
+          "material": true,
+          "pushedAt": "2026-12-11T15:06:05Z",
+          "latestRelease": {
+            "name": "World Monitor v2.11.11",
+            "tag": "v2.11.11",
+            "publishedAt": "2026-12-07T14:28:58Z",
+            "url": "https://github.com/koala73/worldmonitor/releases/tag/v2.11.11"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-01-08T17:26:06Z",
+        "pushedAt": "2026-12-11T15:06:05Z",
+        "totalStars": 92731,
+        "language": "TypeScript",
+        "license": "AGPL-3.0"
+      }
+    },
+    {
+      "name": "ponytail",
+      "owner": "DietrichGebert",
+      "category": "Agent 技能与工具",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "delta": "GitHub Daily Trending #10，近周期新增 645 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+645 stars / today",
+      "heat": 82,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 182,
+          "firstSeenAt": "2026-12-11",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+645 stars / today",
+          "score": 96,
+          "rankDaily": 10,
+          "rankWeekly": null,
+          "starsSince": 645,
+          "snapshotStarDelta": null,
+          "totalStars": 209004
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-11T01:04:04Z",
+          "latestRelease": {
+            "name": "v5.3.3",
+            "tag": "v5.3.3",
+            "publishedAt": "2026-10-29T03:11:08Z",
+            "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.3"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-06-12T00:52:37Z",
+        "pushedAt": "2026-12-11T01:04:04Z",
+        "totalStars": 209004,
+        "language": "JavaScript",
+        "license": "MIT"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Altertable.ai",
+      "maker": "fmerian",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "The agentic platform that puts your company data to work",
+      "signal": "公开 Feed 于 2026-12-11 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 65,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/altertable",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 10 天",
+          "score": 55,
+          "ageDays": 10,
+          "firstSeenAt": "2026-12-11",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-01T05:00:38-08:00",
+          "updatedAt": "2026-12-11T07:10:04-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-01T05:00:38-08:00",
+        "updatedAt": "2026-12-11T07:10:04-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "Exa 3.1",
+      "maker": "Rohan Chaubey",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Faster search for AI agents, with a bigger structured index",
+      "signal": "公开 Feed 于 2026-12-11 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 80,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/exa-ai",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 0 天",
+          "score": 92,
+          "ageDays": 0,
+          "firstSeenAt": "2026-11-22",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日发布",
+          "score": 92,
+          "material": true,
+          "publishedAt": "2026-12-10T11:13:47-08:00",
+          "updatedAt": "2026-12-11T06:52:30-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-10T11:13:47-08:00",
+        "updatedAt": "2026-12-11T06:52:30-08:00",
+        "feedRank": 5
+      }
+    },
+    {
+      "name": "frugl",
+      "maker": "Ambuj Agrawal",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
+      "signal": "公开 Feed 于 2026-12-11 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 68,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-11",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 7 位",
+          "score": 60,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-10T06:49:42-08:00",
+          "updatedAt": "2026-12-11T06:16:08-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-10T06:49:42-08:00",
+        "updatedAt": "2026-12-11T06:16:08-08:00",
+        "feedRank": 7
+      }
+    },
+    {
+      "name": "Koyal TTS by Plivo",
+      "maker": "Vyas Narayan",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "TTS for voice agents native in 14+ languages all <200ms",
+      "signal": "公开 Feed 于 2026-12-11 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 63,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/plivo",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-11",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 9 位",
+          "score": 54,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-08T20:46:33-08:00",
+          "updatedAt": "2026-12-11T07:05:32-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-08T20:46:33-08:00",
+        "updatedAt": "2026-12-11T07:05:32-08:00",
+        "feedRank": 9
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "khazix-skills",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/KKKKhazix/khazix-skills/releases/tag/v1.4.3"
+    },
+    {
+      "name": "hindsight",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2"
+    },
+    {
+      "name": "context-mode",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12"
+    },
+    {
+      "name": "LangBot",
+      "change": "近 3 天有 Release",
+      "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills"
+        },
+        {
+          "label": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Exa 3.1",
+          "url": "https://www.producthunt.com/products/exa-ai"
+        },
+        {
+          "label": "frugl",
+          "url": "https://www.producthunt.com/products/frugl-3"
+        },
+        {
+          "label": "Koyal TTS by Plivo",
+          "url": "https://www.producthunt.com/products/plivo"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "Exa 3.1",
+          "url": "https://www.producthunt.com/products/exa-ai"
+        },
+        {
+          "label": "khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "khazix-skills",
+      "source": "GitHub",
+      "why": "+175 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/KKKKhazix/khazix-skills"
+    },
+    {
+      "rank": 2,
+      "name": "hindsight",
+      "source": "GitHub",
+      "why": "+1,288 stars / today；成熟项目 · 407 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/hindsightai/hindsight"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 khazix-skills 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "linkLabel": "打开 khazix-skills"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-11T23:10:53+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-11/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
