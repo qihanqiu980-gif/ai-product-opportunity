@@ -5,8 +5,8 @@
     "edition": "LIVE · 20261216",
     "title": "AI 产品机会日报",
     "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
-    "generatedAt": "2026-12-16 03:34 CST",
-    "capturedAt": "2026-12-16T03:34:13+08:00",
+    "generatedAt": "2026-12-16 19:45 CST",
+    "capturedAt": "2026-12-16T19:45:29+08:00",
     "isDemo": false,
     "collectionMode": "live",
     "collectionLabel": "实时采集"
@@ -14,9 +14,13 @@
   "brief": [
     {
       "label": "技术供给",
-      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 hyperframes。",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 passenger。",
       "emphasis": "Agent 技能与工具",
       "sources": [
+        {
+          "label": "passenger",
+          "url": "https://github.com/Zaneris/passenger"
+        },
         {
           "label": "hyperframes",
           "url": "https://github.com/heygen-com/hyperframes"
@@ -24,10 +28,6 @@
         {
           "label": "LangBot",
           "url": "https://github.com/langbot-app/LangBot"
-        },
-        {
-          "label": "hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent"
         }
       ]
     },
@@ -37,16 +37,16 @@
       "emphasis": "实质变化",
       "sources": [
         {
-          "label": "hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes"
+          "label": "passenger",
+          "url": "https://github.com/Zaneris/passenger"
         },
         {
           "label": "magnitude",
           "url": "https://github.com/magnitudedev/magnitude"
         },
         {
-          "label": "LangBot",
-          "url": "https://github.com/langbot-app/LangBot"
+          "label": "hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes"
         }
       ]
     },
@@ -56,16 +56,16 @@
       "emphasis": "窄场景产品",
       "sources": [
         {
+          "label": "passenger",
+          "url": "https://github.com/Zaneris/passenger"
+        },
+        {
           "label": "hyperframes",
           "url": "https://github.com/heygen-com/hyperframes"
         },
         {
           "label": "LangBot",
           "url": "https://github.com/langbot-app/LangBot"
-        },
-        {
-          "label": "hermes-agent",
-          "url": "https://github.com/NousResearch/hermes-agent"
         }
       ]
     }
@@ -101,62 +101,62 @@
       "rank": 1,
       "name": "动量上升",
       "score": 100,
-      "summary": "hyperframes 是当前增长最明显的公开信号。",
-      "evidence": "+3,188 stars / today",
+      "summary": "passenger 是当前增长最明显的公开信号。",
+      "evidence": "+521 stars / today",
       "sources": [
         {
-          "label": "hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes"
+          "label": "passenger",
+          "url": "https://github.com/Zaneris/passenger"
         },
         {
           "label": "magnitude",
           "url": "https://github.com/magnitudedev/magnitude"
         },
         {
-          "label": "LangBot",
-          "url": "https://github.com/langbot-app/LangBot"
+          "label": "hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes"
         }
       ]
     },
     {
       "rank": 2,
       "name": "新建、发布与首次捕获",
-      "score": 87,
+      "score": 92,
       "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
-      "evidence": "当前最高新鲜度信号：GoSearch GoAI Proactive Intelligence · PH 发布 1 天。",
+      "evidence": "当前最高新鲜度信号：Nemotron 3.5 Decision · PH 发布 0 天。",
       "sources": [
         {
-          "label": "GoSearch GoAI Proactive Intelligence",
-          "url": "https://www.producthunt.com/products/gosearch"
+          "label": "Nemotron 3.5 Decision",
+          "url": "https://www.producthunt.com/products/nvidia"
         },
         {
-          "label": "Nuv1",
-          "url": "https://www.producthunt.com/products/nuv1"
+          "label": "viewtower.ai",
+          "url": "https://www.producthunt.com/products/viewtower-ai"
         },
         {
-          "label": "Rook-1",
-          "url": "https://www.producthunt.com/products/staysecure-2"
+          "label": "CapTable by Lovie",
+          "url": "https://www.producthunt.com/products/captable-by-lovie"
         }
       ]
     },
     {
       "rank": 3,
       "name": "实质变化",
-      "score": 88,
+      "score": 92,
       "summary": "Release 与明确产品更新优先于普通代码推送。",
-      "evidence": "确认 6 个实质更新；最高信号为 hyperframes · 近 1 天有 Release。",
+      "evidence": "确认 6 个实质更新；最高信号为 passenger · 近 0 天有 Release。",
       "sources": [
         {
-          "label": "hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes"
+          "label": "passenger",
+          "url": "https://github.com/Zaneris/passenger"
         },
         {
           "label": "magnitude",
           "url": "https://github.com/magnitudedev/magnitude"
         },
         {
-          "label": "LangBot",
-          "url": "https://github.com/langbot-app/LangBot"
+          "label": "Nemotron 3.5 Decision",
+          "url": "https://www.producthunt.com/products/nvidia"
         }
       ]
     }
@@ -165,15 +165,19 @@
     "eyebrow": "今日优先机会",
     "title": "围绕Agent 技能与工具的可审计垂直工作流",
     "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
-    "score": 85,
+    "score": 87,
     "confidence": "中高置信",
     "whyNow": [
-      "最高动量信号：+3,188 stars / today",
-      "新鲜度信号：当前最高新鲜度信号：GoSearch GoAI Proactive Intelligence · PH 发布 1 天。",
-      "变化信号：确认 6 个实质更新；最高信号为 hyperframes · 近 1 天有 Release。"
+      "最高动量信号：+521 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Nemotron 3.5 Decision · PH 发布 0 天。",
+      "变化信号：确认 6 个实质更新；最高信号为 passenger · 近 0 天有 Release。"
     ],
     "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
     "sources": [
+      {
+        "label": "passenger",
+        "url": "https://github.com/Zaneris/passenger"
+      },
       {
         "label": "hyperframes",
         "url": "https://github.com/heygen-com/hyperframes"
@@ -183,10 +187,6 @@
         "url": "https://github.com/langbot-app/LangBot"
       },
       {
-        "label": "hermes-agent",
-        "url": "https://github.com/NousResearch/hermes-agent"
-      },
-      {
         "label": "context-mode",
         "url": "https://github.com/mksglu/context-mode"
       }
@@ -194,13 +194,119 @@
   },
   "github": [
     {
+      "name": "passenger",
+      "owner": "Zaneris",
+      "category": "Agent 技能与工具",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "delta": "GitHub Daily Trending #7，近周期新增 521 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+521 stars / today",
+      "heat": 92,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Zaneris/passenger",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 65,
+          "firstSeenAt": "2026-12-16",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+521 stars / today",
+          "score": 100,
+          "rankDaily": 7,
+          "rankWeekly": null,
+          "starsSince": 521,
+          "snapshotStarDelta": null,
+          "totalStars": 1659
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-16T11:00:12Z",
+          "latestRelease": {
+            "name": "Passenger 0.5.7",
+            "tag": "v0.5.7",
+            "publishedAt": "2026-12-16T11:40:10Z",
+            "url": "https://github.com/Zaneris/passenger/releases/tag/v0.5.7"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-10-11T23:52:13Z",
+        "pushedAt": "2026-12-16T11:00:12Z",
+        "totalStars": 1659,
+        "language": "C#",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "magnitude",
+      "owner": "magnitudedev",
+      "category": "模型与推理",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "delta": "GitHub Weekly Trending #6",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+7,804 stars / this week",
+      "heat": 86,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 187 天",
+          "score": 24,
+          "ageDays": 187,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+7,804 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 6,
+          "starsSince": 7804,
+          "snapshotStarDelta": 1475,
+          "totalStars": 20865
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-16T04:39:50Z",
+          "latestRelease": {
+            "name": "@magnitudedev/cli@0.3.34",
+            "tag": "@magnitudedev/cli@0.3.34",
+            "publishedAt": "2026-12-15T22:23:03Z",
+            "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.34"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-06-12T09:06:26Z",
+        "pushedAt": "2026-12-16T04:39:50Z",
+        "totalStars": 20865,
+        "language": "Rust",
+        "license": "Apache-2.0"
+      }
+    },
+    {
       "name": "hyperframes",
       "owner": "heygen-com",
       "category": "Agent 技能与工具",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "delta": "GitHub Daily Trending #2，近周期新增 3,188 stars",
+      "delta": "GitHub Daily Trending #3，近周期新增 2,126 stars",
       "metricLabel": "GitHub Trending · Daily",
-      "metricValue": "+3,188 stars / today",
+      "metricValue": "+2,126 stars / today",
       "heat": 85,
       "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
       "url": "https://github.com/heygen-com/hyperframes",
@@ -216,20 +322,20 @@
         },
         "momentum": {
           "label": "动量",
-          "value": "+3,188 stars / today",
+          "value": "+2,126 stars / today",
           "score": 100,
-          "rankDaily": 2,
+          "rankDaily": 3,
           "rankWeekly": null,
-          "starsSince": 3188,
-          "snapshotStarDelta": 3474,
-          "totalStars": 106410
+          "starsSince": 2126,
+          "snapshotStarDelta": 4846,
+          "totalStars": 107782
         },
         "change": {
           "label": "实质变化",
           "value": "近 1 天有 Release",
           "score": 88,
           "material": true,
-          "pushedAt": "2026-12-15T19:33:07Z",
+          "pushedAt": "2026-12-16T11:45:19Z",
           "latestRelease": {
             "name": "v0.10.46",
             "tag": "v0.10.46",
@@ -240,62 +346,9 @@
       },
       "sourceMeta": {
         "createdAt": "2026-03-10T01:51:06Z",
-        "pushedAt": "2026-12-15T19:33:07Z",
-        "totalStars": 106410,
+        "pushedAt": "2026-12-16T11:45:19Z",
+        "totalStars": 107782,
         "language": "TypeScript",
-        "license": "Apache-2.0"
-      }
-    },
-    {
-      "name": "magnitude",
-      "owner": "magnitudedev",
-      "category": "模型与推理",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "delta": "GitHub Weekly Trending #3",
-      "metricLabel": "GitHub Trending · Weekly",
-      "metricValue": "+8,440 stars / this week",
-      "heat": 85,
-      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "status": "重要更新",
-      "axes": {
-        "novelty": {
-          "label": "新鲜度",
-          "value": "成熟项目 · 187 天",
-          "score": 24,
-          "ageDays": 187,
-          "firstSeenAt": "2026-12-08",
-          "firstSeenToday": false
-        },
-        "momentum": {
-          "label": "动量",
-          "value": "+8,440 stars / this week",
-          "score": 100,
-          "rankDaily": null,
-          "rankWeekly": 3,
-          "starsSince": 8440,
-          "snapshotStarDelta": 977,
-          "totalStars": 20367
-        },
-        "change": {
-          "label": "实质变化",
-          "value": "近 1 天有 Release",
-          "score": 88,
-          "material": true,
-          "pushedAt": "2026-12-15T19:24:14Z",
-          "latestRelease": {
-            "name": "@magnitudedev/cli@0.3.33",
-            "tag": "@magnitudedev/cli@0.3.33",
-            "publishedAt": "2026-12-15T06:44:21Z",
-            "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.33"
-          }
-        }
-      },
-      "sourceMeta": {
-        "createdAt": "2026-06-12T09:06:26Z",
-        "pushedAt": "2026-12-15T19:24:14Z",
-        "totalStars": 20367,
-        "language": "Rust",
         "license": "Apache-2.0"
       }
     },
@@ -303,10 +356,10 @@
       "name": "LangBot",
       "owner": "langbot-app",
       "category": "Agent 技能与工具",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "delta": "GitHub Weekly Trending #4",
       "metricLabel": "GitHub Trending · Weekly",
-      "metricValue": "+5,089 stars / this week",
+      "metricValue": "+5,036 stars / this week",
       "heat": 85,
       "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
       "url": "https://github.com/langbot-app/LangBot",
@@ -322,20 +375,20 @@
         },
         "momentum": {
           "label": "动量",
-          "value": "+5,089 stars / this week",
+          "value": "+5,036 stars / this week",
           "score": 100,
           "rankDaily": null,
           "rankWeekly": 4,
-          "starsSince": 5089,
-          "snapshotStarDelta": 353,
-          "totalStars": 25017
+          "starsSince": 5036,
+          "snapshotStarDelta": 536,
+          "totalStars": 25200
         },
         "change": {
           "label": "实质变化",
           "value": "近 1 天有 Release",
           "score": 88,
           "material": true,
-          "pushedAt": "2026-12-15T19:33:18Z",
+          "pushedAt": "2026-12-16T11:37:56Z",
           "latestRelease": {
             "name": "LangBot v4.12.3",
             "tag": "v4.12.3",
@@ -346,63 +399,10 @@
       },
       "sourceMeta": {
         "createdAt": "2022-12-07T08:48:02Z",
-        "pushedAt": "2026-12-15T19:33:18Z",
-        "totalStars": 25017,
+        "pushedAt": "2026-12-16T11:37:56Z",
+        "totalStars": 25200,
         "language": "Python",
         "license": "Apache-2.0"
-      }
-    },
-    {
-      "name": "hermes-agent",
-      "owner": "NousResearch",
-      "category": "Agent 技能与工具",
-      "description": "The agent that grows with you",
-      "delta": "GitHub Daily Trending #3，近周期新增 671 stars",
-      "metricLabel": "GitHub Trending · Daily",
-      "metricValue": "+671 stars / today",
-      "heat": 84,
-      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "status": "重要更新",
-      "axes": {
-        "novelty": {
-          "label": "新鲜度",
-          "value": "成熟项目 · 511 天",
-          "score": 24,
-          "ageDays": 511,
-          "firstSeenAt": "2026-12-10",
-          "firstSeenToday": false
-        },
-        "momentum": {
-          "label": "动量",
-          "value": "+671 stars / today",
-          "score": 100,
-          "rankDaily": 3,
-          "rankWeekly": 13,
-          "starsSince": 671,
-          "snapshotStarDelta": 844,
-          "totalStars": 272891
-        },
-        "change": {
-          "label": "实质变化",
-          "value": "近 2 天有 Release",
-          "score": 84,
-          "material": true,
-          "pushedAt": "2026-12-15T19:33:52Z",
-          "latestRelease": {
-            "name": "Hermes Agent v1.0.4",
-            "tag": "v1.0.4",
-            "publishedAt": "2026-12-14T15:00:28Z",
-            "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4"
-          }
-        }
-      },
-      "sourceMeta": {
-        "createdAt": "2025-07-22T22:22:28Z",
-        "pushedAt": "2026-12-15T19:33:52Z",
-        "totalStars": 272891,
-        "language": "Python",
-        "license": "NOASSERTION"
       }
     },
     {
@@ -410,9 +410,9 @@
       "owner": "mksglu",
       "category": "Agent 技能与工具",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "delta": "GitHub Daily Trending #7，近周期新增 970 stars",
-      "metricLabel": "GitHub Trending · Daily",
-      "metricValue": "+970 stars / today",
+      "delta": "GitHub Weekly Trending #1",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+5,826 stars / this week",
       "heat": 84,
       "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
       "url": "https://github.com/mksglu/context-mode",
@@ -428,20 +428,20 @@
         },
         "momentum": {
           "label": "动量",
-          "value": "+970 stars / today",
+          "value": "+5,826 stars / this week",
           "score": 100,
-          "rankDaily": 7,
+          "rankDaily": null,
           "rankWeekly": 1,
-          "starsSince": 970,
-          "snapshotStarDelta": 1090,
-          "totalStars": 41053
+          "starsSince": 5826,
+          "snapshotStarDelta": 1596,
+          "totalStars": 41559
         },
         "change": {
           "label": "实质变化",
           "value": "近 2 天有 Release",
           "score": 84,
           "material": true,
-          "pushedAt": "2026-12-15T19:18:14Z",
+          "pushedAt": "2026-12-16T07:06:36Z",
           "latestRelease": {
             "name": "v2.2.20",
             "tag": "v2.2.20",
@@ -452,119 +452,72 @@
       },
       "sourceMeta": {
         "createdAt": "2026-02-23T05:56:28Z",
-        "pushedAt": "2026-12-15T19:18:14Z",
-        "totalStars": 41053,
+        "pushedAt": "2026-12-16T07:06:36Z",
+        "totalStars": 41559,
         "language": "JavaScript",
         "license": "NOASSERTION"
       }
     },
     {
-      "name": "superpowers",
-      "owner": "obra",
+      "name": "claude-code-best-practice",
+      "owner": "shanraisshan",
       "category": "Agent 技能与工具",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "delta": "GitHub Daily Trending #6，近周期新增 589 stars",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "delta": "GitHub Daily Trending #4，近周期新增 160 stars",
       "metricLabel": "GitHub Trending · Daily",
-      "metricValue": "+589 stars / today",
-      "heat": 83,
+      "metricValue": "+160 stars / today",
+      "heat": 82,
       "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
-      "url": "https://github.com/obra/superpowers",
-      "status": "重要更新",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "status": "今日首次捕获",
       "axes": {
         "novelty": {
           "label": "新鲜度",
-          "value": "成熟项目 · 432 天",
-          "score": 24,
-          "ageDays": 432,
-          "firstSeenAt": "2026-11-18",
-          "firstSeenToday": false
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 411,
+          "firstSeenAt": "2026-12-16",
+          "firstSeenToday": true
         },
         "momentum": {
           "label": "动量",
-          "value": "+589 stars / today",
-          "score": 100,
-          "rankDaily": 6,
+          "value": "+160 stars / today",
+          "score": 96,
+          "rankDaily": 4,
           "rankWeekly": null,
-          "starsSince": 589,
+          "starsSince": 160,
           "snapshotStarDelta": null,
-          "totalStars": 338404
+          "totalStars": 70667
         },
         "change": {
           "label": "实质变化",
-          "value": "近 4 天有 Release",
-          "score": 76,
-          "material": true,
-          "pushedAt": "2026-12-12T00:33:23Z",
-          "latestRelease": {
-            "name": "v7.1.0",
-            "tag": "v7.1.0",
-            "publishedAt": "2026-12-12T00:03:32Z",
-            "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0"
-          }
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-16T06:33:30Z",
+          "latestRelease": null
         }
       },
       "sourceMeta": {
-        "createdAt": "2025-10-09T19:45:18Z",
-        "pushedAt": "2026-12-12T00:33:23Z",
-        "totalStars": 338404,
-        "language": "Shell",
+        "createdAt": "2025-10-31T14:15:28Z",
+        "pushedAt": "2026-12-16T06:33:30Z",
+        "totalStars": 70667,
+        "language": "HTML",
         "license": "MIT"
       }
     }
   ],
   "productHunt": [
     {
-      "name": "Klex Bots",
-      "maker": "Garry Tan",
-      "category": "AI 应用",
+      "name": "viewtower.ai",
+      "maker": "fmerian",
+      "category": "Agent 技能与工具",
       "target": "关注新产品与 AI 工作流的早期用户",
-      "description": "Open Source AI Teammates for your Business",
-      "signal": "公开 Feed 于 2026-12-15 更新；Feed 不提供票数与精确日榜排名",
-      "heat": 67,
-      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
-      "url": "https://www.producthunt.com/products/klex-bots",
-      "status": "近期发布",
-      "axes": {
-        "novelty": {
-          "label": "新鲜度",
-          "value": "PH 发布 7 天",
-          "score": 57,
-          "ageDays": 7,
-          "firstSeenAt": "2026-12-16",
-          "firstSeenToday": true
-        },
-        "momentum": {
-          "label": "动量",
-          "value": "公开 Feed 第 1 位",
-          "score": 78,
-          "metric": "feed_position",
-          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
-        },
-        "change": {
-          "label": "实质变化",
-          "value": "今日 Feed 更新",
-          "score": 58,
-          "material": false,
-          "publishedAt": "2026-12-09T06:47:12-08:00",
-          "updatedAt": "2026-12-15T09:47:01-08:00"
-        }
-      },
-      "sourceMeta": {
-        "publishedAt": "2026-12-09T06:47:12-08:00",
-        "updatedAt": "2026-12-15T09:47:01-08:00",
-        "feedRank": 1
-      }
-    },
-    {
-      "name": "GoSearch GoAI Proactive Intelligence",
-      "maker": "Garry Tan",
-      "category": "知识与记忆",
-      "target": "关注新产品与 AI 工作流的早期用户",
-      "description": "Your proactive AI assistant built for the enterprise",
-      "signal": "公开 Feed 于 2026-12-15 更新；Feed 不提供票数与精确日榜排名",
-      "heat": 73,
-      "opportunity": "让用户能够查看、修正、授权和删除长期记忆，而不只是提升召回率。",
-      "url": "https://www.producthunt.com/products/gosearch",
+      "description": "Manage and Sync AI Agent Skills across your team and agents.",
+      "signal": "公开 Feed 于 2026-12-16 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 75,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/viewtower-ai",
       "status": "近期发布",
       "axes": {
         "novelty": {
@@ -577,8 +530,8 @@
         },
         "momentum": {
           "label": "动量",
-          "value": "公开 Feed 第 3 位",
-          "score": 72,
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
           "metric": "feed_position",
           "dataGap": "公开 Feed 不提供票数和精确日榜排名"
         },
@@ -587,33 +540,33 @@
           "value": "今日 Feed 更新",
           "score": 58,
           "material": false,
-          "publishedAt": "2026-12-14T12:07:35-08:00",
-          "updatedAt": "2026-12-15T11:03:48-08:00"
+          "publishedAt": "2026-12-14T08:13:36-08:00",
+          "updatedAt": "2026-12-16T03:31:42-08:00"
         }
       },
       "sourceMeta": {
-        "publishedAt": "2026-12-14T12:07:35-08:00",
-        "updatedAt": "2026-12-15T11:03:48-08:00",
-        "feedRank": 3
+        "publishedAt": "2026-12-14T08:13:36-08:00",
+        "updatedAt": "2026-12-16T03:31:42-08:00",
+        "feedRank": 2
       }
     },
     {
-      "name": "Nuv1",
-      "maker": "Massimo Di Leo",
-      "category": "AI 应用",
+      "name": "CapTable by Lovie",
+      "maker": "Daniel Aydin",
+      "category": "Agent 技能与工具",
       "target": "关注新产品与 AI 工作流的早期用户",
-      "description": "A DIY pocket AI companion with a temperament of its own",
-      "signal": "公开 Feed 于 2026-12-15 更新；Feed 不提供票数与精确日榜排名",
-      "heat": 72,
-      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
-      "url": "https://www.producthunt.com/products/nuv1",
+      "description": "Your cap table, MCP first. Built from the SAFEs you signed.",
+      "signal": "公开 Feed 于 2026-12-16 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 69,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/captable-by-lovie",
       "status": "近期发布",
       "axes": {
         "novelty": {
           "label": "新鲜度",
-          "value": "PH 发布 1 天",
-          "score": 87,
-          "ageDays": 1,
+          "value": "PH 发布 3 天",
+          "score": 77,
+          "ageDays": 3,
           "firstSeenAt": "2026-12-16",
           "firstSeenToday": true
         },
@@ -629,33 +582,33 @@
           "value": "今日 Feed 更新",
           "score": 58,
           "material": false,
-          "publishedAt": "2026-12-14T23:53:37-08:00",
-          "updatedAt": "2026-12-15T10:04:48-08:00"
+          "publishedAt": "2026-12-12T12:06:03-08:00",
+          "updatedAt": "2026-12-16T02:54:31-08:00"
         }
       },
       "sourceMeta": {
-        "publishedAt": "2026-12-14T23:53:37-08:00",
-        "updatedAt": "2026-12-15T10:04:48-08:00",
+        "publishedAt": "2026-12-12T12:06:03-08:00",
+        "updatedAt": "2026-12-16T02:54:31-08:00",
         "feedRank": 4
       }
     },
     {
-      "name": "Rook-1",
-      "maker": "Othmane N.",
+      "name": "Paradev Cloud",
+      "maker": "Garry Tan",
       "category": "Agent 技能与工具",
       "target": "关注新产品与 AI 工作流的早期用户",
-      "description": "Always on security agents that find + fix risks in your code",
-      "signal": "公开 Feed 于 2026-12-15 更新；Feed 不提供票数与精确日榜排名",
-      "heat": 69,
+      "description": "Run your coding agents in cloud workspaces",
+      "signal": "公开 Feed 于 2026-12-16 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 60,
       "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
-      "url": "https://www.producthunt.com/products/staysecure-2",
+      "url": "https://www.producthunt.com/products/superset-5",
       "status": "近期发布",
       "axes": {
         "novelty": {
           "label": "新鲜度",
-          "value": "PH 发布 1 天",
-          "score": 87,
-          "ageDays": 1,
+          "value": "PH 发布 7 天",
+          "score": 57,
+          "ageDays": 7,
           "firstSeenAt": "2026-12-16",
           "firstSeenToday": true
         },
@@ -671,37 +624,79 @@
           "value": "今日 Feed 更新",
           "score": 58,
           "material": false,
-          "publishedAt": "2026-12-14T13:20:47-08:00",
-          "updatedAt": "2026-12-15T11:29:01-08:00"
+          "publishedAt": "2026-12-08T16:08:54-08:00",
+          "updatedAt": "2026-12-16T03:25:39-08:00"
         }
       },
       "sourceMeta": {
-        "publishedAt": "2026-12-14T13:20:47-08:00",
-        "updatedAt": "2026-12-15T11:29:01-08:00",
+        "publishedAt": "2026-12-08T16:08:54-08:00",
+        "updatedAt": "2026-12-16T03:25:39-08:00",
         "feedRank": 6
+      }
+    },
+    {
+      "name": "Nemotron 3.5 Decision",
+      "maker": "Deepak    🏆",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Intelligent Decision-Making for AI Agents",
+      "signal": "公开 Feed 于 2026-12-16 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 77,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 0 天",
+          "score": 92,
+          "ageDays": 0,
+          "firstSeenAt": "2026-12-16",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 7 位",
+          "score": 60,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日发布",
+          "score": 92,
+          "material": true,
+          "publishedAt": "2026-12-15T20:39:03-08:00",
+          "updatedAt": "2026-12-16T03:31:23-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-15T20:39:03-08:00",
+        "updatedAt": "2026-12-16T03:31:23-08:00",
+        "feedRank": 7
       }
     }
   ],
   "updates": [
+    {
+      "name": "passenger",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/Zaneris/passenger/releases/tag/v0.5.7"
+    },
+    {
+      "name": "magnitude",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.34"
+    },
     {
       "name": "hyperframes",
       "change": "近 1 天有 Release",
       "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46"
     },
     {
-      "name": "magnitude",
-      "change": "近 1 天有 Release",
-      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.33"
-    },
-    {
       "name": "LangBot",
       "change": "近 1 天有 Release",
       "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.3"
-    },
-    {
-      "name": "hermes-agent",
-      "change": "近 2 天有 Release",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4"
     }
   ],
   "crossOpportunities": [
@@ -712,16 +707,16 @@
       "confidence": "中高置信",
       "sources": [
         {
-          "label": "hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes"
+          "label": "passenger",
+          "url": "https://github.com/Zaneris/passenger"
         },
         {
           "label": "magnitude",
           "url": "https://github.com/magnitudedev/magnitude"
         },
         {
-          "label": "LangBot",
-          "url": "https://github.com/langbot-app/LangBot"
+          "label": "hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes"
         }
       ]
     },
@@ -732,16 +727,16 @@
       "confidence": "中高",
       "sources": [
         {
-          "label": "GoSearch GoAI Proactive Intelligence",
-          "url": "https://www.producthunt.com/products/gosearch"
+          "label": "Nemotron 3.5 Decision",
+          "url": "https://www.producthunt.com/products/nvidia"
         },
         {
-          "label": "Nuv1",
-          "url": "https://www.producthunt.com/products/nuv1"
+          "label": "viewtower.ai",
+          "url": "https://www.producthunt.com/products/viewtower-ai"
         },
         {
-          "label": "Rook-1",
-          "url": "https://www.producthunt.com/products/staysecure-2"
+          "label": "CapTable by Lovie",
+          "url": "https://www.producthunt.com/products/captable-by-lovie"
         }
       ]
     },
@@ -752,16 +747,16 @@
       "confidence": "中",
       "sources": [
         {
-          "label": "hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes"
+          "label": "passenger",
+          "url": "https://github.com/Zaneris/passenger"
         },
         {
           "label": "magnitude",
           "url": "https://github.com/magnitudedev/magnitude"
         },
         {
-          "label": "LangBot",
-          "url": "https://github.com/langbot-app/LangBot"
+          "label": "Nemotron 3.5 Decision",
+          "url": "https://www.producthunt.com/products/nvidia"
         }
       ]
     }
@@ -769,19 +764,19 @@
   "recommendations": [
     {
       "rank": 1,
-      "name": "hyperframes",
+      "name": "passenger",
       "source": "GitHub",
-      "why": "+3,188 stars / today；成熟项目 · 281 天。",
+      "why": "+521 stars / today；今日首次捕获。",
       "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
       "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
       "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
-      "url": "https://github.com/heygen-com/hyperframes"
+      "url": "https://github.com/Zaneris/passenger"
     },
     {
       "rank": 2,
       "name": "magnitude",
       "source": "GitHub",
-      "why": "+8,440 stars / this week；成熟项目 · 187 天。",
+      "why": "+7,804 stars / this week；成熟项目 · 187 天。",
       "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
       "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
       "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
@@ -796,10 +791,10 @@
     },
     {
       "minutes": 10,
-      "task": "打开 hyperframes 的原始页面",
+      "task": "打开 passenger 的原始页面",
       "outcome": "确认 README、Release 与实际能力边界",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "linkLabel": "打开 hyperframes"
+      "url": "https://github.com/Zaneris/passenger",
+      "linkLabel": "打开 passenger"
     },
     {
       "minutes": 10,
@@ -817,7 +812,7 @@
     "historySnapshots": 27,
     "duplicatesExcluded": 0,
     "status": "完整",
-    "note": "实时采集于 2026-12-16T03:34:13+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 27 个此前日期快照。",
+    "note": "实时采集于 2026-12-16T19:45:29+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 27 个此前日期快照。",
     "snapshotPath": "snapshots/2026-12-16/snapshot.json",
     "sources": [
       {
