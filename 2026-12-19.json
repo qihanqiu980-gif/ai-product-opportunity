@@ -1,0 +1,825 @@
+{
+  "meta": {
+    "date": "2026-12-19",
+    "weekday": "星期六",
+    "edition": "LIVE · 20261219",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-19 13:16 CST",
+    "capturedAt": "2026-12-19T13:16:31+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 cinetic。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，2 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "2",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "27/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "cinetic 是当前增长最明显的公开信号。",
+      "evidence": "+677 stars / today",
+      "sources": [
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 82,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Inflow AI · PH 发布 2 天。",
+      "sources": [
+        {
+          "label": "Inflow AI",
+          "url": "https://www.producthunt.com/products/meridian-16"
+        },
+        {
+          "label": "OpenQodex",
+          "url": "https://www.producthunt.com/products/openqodex"
+        },
+        {
+          "label": "B8Grid",
+          "url": "https://www.producthunt.com/products/b8grid"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 80,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 2 个实质更新；最高信号为 cinetic · 近 3 天有 Release。",
+      "sources": [
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 83,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+677 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Inflow AI · PH 发布 2 天。",
+      "变化信号：确认 2 个实质更新；最高信号为 cinetic · 近 3 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "label": "superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      {
+        "label": "gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills"
+      },
+      {
+        "label": "claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "cinetic",
+      "owner": "Leonxlnx",
+      "category": "Agent 技能与工具",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "delta": "GitHub Daily Trending #2，近周期新增 677 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+677 stars / today",
+      "heat": 89,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 81,
+          "firstSeenAt": "2026-12-19",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+677 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": 13,
+          "starsSince": 677,
+          "snapshotStarDelta": null,
+          "totalStars": 4228
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 3 天有 Release",
+          "score": 80,
+          "material": true,
+          "pushedAt": "2026-12-16T16:54:37Z",
+          "latestRelease": {
+            "name": "Cinetic v3",
+            "tag": "v3.0.0",
+            "publishedAt": "2026-12-16T15:27:17Z",
+            "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-09-28T22:57:22Z",
+        "pushedAt": "2026-12-16T16:54:37Z",
+        "totalStars": 4228,
+        "language": "TypeScript",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "superpowers",
+      "owner": "obra",
+      "category": "Agent 技能与工具",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "delta": "GitHub Daily Trending #8，近周期新增 712 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+712 stars / today",
+      "heat": 80,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/obra/superpowers",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 435 天",
+          "score": 24,
+          "ageDays": 435,
+          "firstSeenAt": "2026-11-19",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+712 stars / today",
+          "score": 100,
+          "rankDaily": 8,
+          "rankWeekly": null,
+          "starsSince": 712,
+          "snapshotStarDelta": 596,
+          "totalStars": 340520
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 7 天有 Release",
+          "score": 64,
+          "material": true,
+          "pushedAt": "2026-12-18T17:52:18Z",
+          "latestRelease": {
+            "name": "v7.1.0",
+            "tag": "v7.1.0",
+            "publishedAt": "2026-12-12T00:03:32Z",
+            "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-10-09T19:45:18Z",
+        "pushedAt": "2026-12-18T17:52:18Z",
+        "totalStars": 340520,
+        "language": "Shell",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "gemini-skills",
+      "owner": "google-gemini",
+      "category": "Agent 技能与工具",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "delta": "GitHub Daily Trending #5，近周期新增 718 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+718 stars / today",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 316 天",
+          "score": 24,
+          "ageDays": 316,
+          "firstSeenAt": "2026-12-18",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+718 stars / today",
+          "score": 100,
+          "rankDaily": 5,
+          "rankWeekly": null,
+          "starsSince": 718,
+          "snapshotStarDelta": 512,
+          "totalStars": 6650
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-18T16:38:38Z",
+          "latestRelease": null
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-06T04:17:28Z",
+        "pushedAt": "2026-12-18T16:38:38Z",
+        "totalStars": 6650,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "claude-code-best-practice",
+      "owner": "shanraisshan",
+      "category": "Agent 技能与工具",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "delta": "GitHub Daily Trending #7，近周期新增 1,184 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,184 stars / today",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 414 天",
+          "score": 24,
+          "ageDays": 414,
+          "firstSeenAt": "2026-12-16",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,184 stars / today",
+          "score": 100,
+          "rankDaily": 7,
+          "rankWeekly": 8,
+          "starsSince": 1184,
+          "snapshotStarDelta": 956,
+          "totalStars": 73715
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-19T05:03:15Z",
+          "latestRelease": null
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-10-31T14:15:28Z",
+        "pushedAt": "2026-12-19T05:03:15Z",
+        "totalStars": 73715,
+        "language": "HTML",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "category": "Agent 技能与工具",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "delta": "GitHub Weekly Trending #1",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+8,898 stars / this week",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 561 天",
+          "score": 24,
+          "ageDays": 561,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+8,898 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 1,
+          "starsSince": 8898,
+          "snapshotStarDelta": 711,
+          "totalStars": 20089
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-19T01:18:29Z",
+          "latestRelease": {
+            "name": "v2.2.2",
+            "tag": "v2.2.2",
+            "publishedAt": "2026-10-28T05:56:43Z",
+            "url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.2.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-06-06T12:55:02Z",
+        "pushedAt": "2026-12-19T01:18:29Z",
+        "totalStars": 20089,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "skills",
+      "owner": "mattpocock",
+      "category": "Agent 技能与工具",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "delta": "GitHub Daily Trending #1，近周期新增 1,243 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,243 stars / today",
+      "heat": 76,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/mattpocock/skills",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 319 天",
+          "score": 24,
+          "ageDays": 319,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,243 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": null,
+          "starsSince": 1243,
+          "snapshotStarDelta": 1114,
+          "totalStars": 352224
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-12-18T14:01:40Z",
+          "latestRelease": {
+            "name": "v1.3.2",
+            "tag": "v1.3.2",
+            "publishedAt": "2026-10-29T10:27:41Z",
+            "url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-03T11:15:53Z",
+        "pushedAt": "2026-12-18T14:01:40Z",
+        "totalStars": 352224,
+        "language": "Shell",
+        "license": "MIT"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Inflow AI",
+      "maker": "Rohan Chaubey",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Bring AI to every text field for context aware output",
+      "signal": "公开 Feed 于 2026-12-18 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 75,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-19",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 1 位",
+          "score": 78,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-17T05:48:13-08:00",
+          "updatedAt": "2026-12-18T21:15:34-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-17T05:48:13-08:00",
+        "updatedAt": "2026-12-18T21:15:34-08:00",
+        "feedRank": 1
+      }
+    },
+    {
+      "name": "OpenQodex",
+      "maker": "Siddhant Mohan",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Open source AI code review with your own AI subscription",
+      "signal": "公开 Feed 于 2026-12-18 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 73,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/openqodex",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-19",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-16T23:37:07-08:00",
+          "updatedAt": "2026-12-18T21:15:23-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-16T23:37:07-08:00",
+        "updatedAt": "2026-12-18T21:15:23-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "B8Grid",
+      "maker": "Zac Zuo",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Source control for parallel AI coding agents",
+      "signal": "公开 Feed 于 2026-12-18 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 69,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 3 天",
+          "score": 77,
+          "ageDays": 3,
+          "firstSeenAt": "2026-12-19",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 4 位",
+          "score": 69,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-15T20:57:09-08:00",
+          "updatedAt": "2026-12-18T19:27:59-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-15T20:57:09-08:00",
+        "updatedAt": "2026-12-18T19:27:59-08:00",
+        "feedRank": 4
+      }
+    },
+    {
+      "name": "Agentcall",
+      "maker": "Anand Balakrishnan",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Your AI agents join meetings and speak 90+ languages",
+      "signal": "公开 Feed 于 2026-12-18 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 62,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 8 天",
+          "score": 57,
+          "ageDays": 8,
+          "firstSeenAt": "2026-12-19",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-11T00:59:36-08:00",
+          "updatedAt": "2026-12-18T21:12:42-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-11T00:59:36-08:00",
+        "updatedAt": "2026-12-18T21:12:42-08:00",
+        "feedRank": 5
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "cinetic",
+      "change": "近 3 天有 Release",
+      "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+    },
+    {
+      "name": "superpowers",
+      "change": "近 7 天有 Release",
+      "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Inflow AI",
+          "url": "https://www.producthunt.com/products/meridian-16"
+        },
+        {
+          "label": "OpenQodex",
+          "url": "https://www.producthunt.com/products/openqodex"
+        },
+        {
+          "label": "B8Grid",
+          "url": "https://www.producthunt.com/products/b8grid"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "label": "gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "cinetic",
+      "source": "GitHub",
+      "why": "+677 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "rank": 2,
+      "name": "superpowers",
+      "source": "GitHub",
+      "why": "+712 stars / today；成熟项目 · 435 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/obra/superpowers"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 cinetic 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "linkLabel": "打开 cinetic"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 27,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-19T13:16:31+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 27 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-19/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
