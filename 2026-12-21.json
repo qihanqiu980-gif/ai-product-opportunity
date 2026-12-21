@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-21",
+    "weekday": "星期一",
+    "edition": "LIVE · 20261221",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-21 13:43 CST",
+    "capturedAt": "2026-12-21T13:43:35+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 jcode。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "label": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，4 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "label": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "label": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "4",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "27/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "agentic-awesome-skills 是当前增长最明显的公开信号。",
+      "evidence": "+613 stars / today",
+      "sources": [
+        {
+          "label": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 62,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：NotchOne · PH 发布 6 天。",
+      "sources": [
+        {
+          "label": "NotchOne",
+          "url": "https://www.producthunt.com/products/notchone"
+        },
+        {
+          "label": "Fish Audio Realtime1-Mini",
+          "url": "https://www.producthunt.com/products/fish-speech"
+        },
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 4 个实质更新；最高信号为 agentic-awesome-skills · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "label": "anarlog",
+          "url": "https://github.com/fastrepl/anarlog"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 85,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+613 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：NotchOne · PH 发布 6 天。",
+      "变化信号：确认 4 个实质更新；最高信号为 agentic-awesome-skills · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "jcode",
+        "url": "https://github.com/1jehuang/jcode"
+      },
+      {
+        "label": "agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
+      },
+      {
+        "label": "cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "label": "anarlog",
+        "url": "https://github.com/fastrepl/anarlog"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "jcode",
+      "owner": "1jehuang",
+      "category": "Agent 技能与工具",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "delta": "GitHub Daily Trending #5，近周期新增 180 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+180 stars / today",
+      "heat": 87,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/1jehuang/jcode",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 350,
+          "firstSeenAt": "2026-12-21",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+180 stars / today",
+          "score": 95,
+          "rankDaily": 5,
+          "rankWeekly": null,
+          "starsSince": 180,
+          "snapshotStarDelta": null,
+          "totalStars": 23172
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-21T03:27:18Z",
+          "latestRelease": {
+            "name": "v1.11.7",
+            "tag": "v1.11.7",
+            "publishedAt": "2026-12-19T13:26:11Z",
+            "url": "https://github.com/1jehuang/jcode/releases/tag/v1.11.7"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-01-05T09:43:36Z",
+        "pushedAt": "2026-12-21T03:27:18Z",
+        "totalStars": 23172,
+        "language": "Rust",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "agentic-awesome-skills",
+      "owner": "sickn33",
+      "category": "Agent 技能与工具",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "delta": "GitHub Daily Trending #7，近周期新增 613 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+613 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 340 天",
+          "score": 24,
+          "ageDays": 340,
+          "firstSeenAt": "2026-12-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+613 stars / today",
+          "score": 100,
+          "rankDaily": 7,
+          "rankWeekly": null,
+          "starsSince": 613,
+          "snapshotStarDelta": 706,
+          "totalStars": 52961
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-21T05:23:07Z",
+          "latestRelease": {
+            "name": "v22.9.0 \"Phone panes, launch audits and transcript pipelines\"",
+            "tag": "v22.9.0",
+            "publishedAt": "2026-12-20T16:46:12Z",
+            "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v22.9.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-01-14T17:48:09Z",
+        "pushedAt": "2026-12-21T05:23:07Z",
+        "totalStars": 52961,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "cinetic",
+      "owner": "Leonxlnx",
+      "category": "Agent 技能与工具",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "delta": "GitHub Daily Trending #3，近周期新增 1,369 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,369 stars / today",
+      "heat": 82,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 83 天",
+          "score": 24,
+          "ageDays": 83,
+          "firstSeenAt": "2026-12-19",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,369 stars / today",
+          "score": 100,
+          "rankDaily": 3,
+          "rankWeekly": 6,
+          "starsSince": 1369,
+          "snapshotStarDelta": 1788,
+          "totalStars": 7339
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 5 天有 Release",
+          "score": 72,
+          "material": true,
+          "pushedAt": "2026-12-19T21:40:49Z",
+          "latestRelease": {
+            "name": "Cinetic v3",
+            "tag": "v3.0.0",
+            "publishedAt": "2026-12-16T15:27:17Z",
+            "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-09-28T22:57:22Z",
+        "pushedAt": "2026-12-19T21:40:49Z",
+        "totalStars": 7339,
+        "language": "TypeScript",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "category": "Agent 技能与工具",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "delta": "GitHub Daily Trending #10，近周期新增 533 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+533 stars / today",
+      "heat": 81,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/fastrepl/anarlog",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 742 天",
+          "score": 24,
+          "ageDays": 742,
+          "firstSeenAt": "2026-12-19",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+533 stars / today",
+          "score": 94,
+          "rankDaily": 10,
+          "rankWeekly": null,
+          "starsSince": 533,
+          "snapshotStarDelta": 777,
+          "totalStars": 11957
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-21T05:19:57Z",
+          "latestRelease": {
+            "name": "desktop_v2.0.20",
+            "tag": "desktop_v2.0.20",
+            "publishedAt": "2026-12-18T21:54:30Z",
+            "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.20"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2024-12-09T02:51:21Z",
+        "pushedAt": "2026-12-21T05:19:57Z",
+        "totalStars": 11957,
+        "language": "Rust",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "knolo-core",
+      "owner": "HiveForensics-AI",
+      "category": "Agent 技能与工具",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "delta": "GitHub Daily Trending #2，近周期新增 327 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+327 stars / today",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 483 天",
+          "score": 24,
+          "ageDays": 483,
+          "firstSeenAt": "2026-12-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+327 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": null,
+          "starsSince": 327,
+          "snapshotStarDelta": 424,
+          "totalStars": 937
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-20T22:06:20Z",
+          "latestRelease": {
+            "name": "v5.5.1",
+            "tag": "v5.5.1",
+            "publishedAt": "2026-10-10T07:46:16Z",
+            "url": "https://github.com/HiveForensics-AI/knolo-core/releases/tag/v5.5.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-08-24T20:27:08Z",
+        "pushedAt": "2026-12-20T22:06:20Z",
+        "totalStars": 937,
+        "language": "JavaScript",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "category": "Agent 技能与工具",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "delta": "GitHub Weekly Trending #1",
+      "metricLabel": "GitHub Trending · Weekly",
+      "metricValue": "+9,491 stars / this week",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 563 天",
+          "score": 24,
+          "ageDays": 563,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+9,491 stars / this week",
+          "score": 100,
+          "rankDaily": null,
+          "rankWeekly": 1,
+          "starsSince": 9491,
+          "snapshotStarDelta": 587,
+          "totalStars": 21237
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-21T05:00:30Z",
+          "latestRelease": {
+            "name": "v2.2.2",
+            "tag": "v2.2.2",
+            "publishedAt": "2026-10-28T05:56:43Z",
+            "url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.2.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-06-06T12:55:02Z",
+        "pushedAt": "2026-12-21T05:00:30Z",
+        "totalStars": 21237,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "NotchOne",
+      "maker": "Devendra Tayade",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Your Mac's notch, for coding agents and everyday tools",
+      "signal": "公开 Feed 于 2026-12-20 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 67,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/notchone",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 6 天",
+          "score": 62,
+          "ageDays": 6,
+          "firstSeenAt": "2026-12-05",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-15T01:01:00-08:00",
+          "updatedAt": "2026-12-20T20:44:05-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-15T01:01:00-08:00",
+        "updatedAt": "2026-12-20T20:44:05-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "Morgen MCP",
+      "maker": "Jim Hartung",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Plan your day by asking Claude or ChatGPT",
+      "signal": "公开 Feed 于 2026-12-20 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 62,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/morgen",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 11 天",
+          "score": 54,
+          "ageDays": 11,
+          "firstSeenAt": "2026-12-21",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 4 位",
+          "score": 69,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-10T01:50:29-08:00",
+          "updatedAt": "2026-12-20T21:39:15-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-10T01:50:29-08:00",
+        "updatedAt": "2026-12-20T21:39:15-08:00",
+        "feedRank": 4
+      }
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini",
+      "maker": "Rohan Chaubey",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Open-weight full-duplex voice agent with 77 ms latency",
+      "signal": "公开 Feed 于 2026-12-20 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 63,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/fish-speech",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 6 天",
+          "score": 62,
+          "ageDays": 6,
+          "firstSeenAt": "2026-12-08",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-14T09:04:11-08:00",
+          "updatedAt": "2026-12-20T21:37:13-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-14T09:04:11-08:00",
+        "updatedAt": "2026-12-20T21:37:13-08:00",
+        "feedRank": 5
+      }
+    },
+    {
+      "name": "Helmo",
+      "maker": "Ano",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Your coding agents, in the MacBook notch",
+      "signal": "公开 Feed 于 2026-12-20 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 56,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/helmo",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 7 天",
+          "score": 57,
+          "ageDays": 7,
+          "firstSeenAt": "2026-12-21",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 9 位",
+          "score": 54,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-14T01:28:13-08:00",
+          "updatedAt": "2026-12-20T21:42:06-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-14T01:28:13-08:00",
+        "updatedAt": "2026-12-20T21:42:06-08:00",
+        "feedRank": 9
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "jcode",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/1jehuang/jcode/releases/tag/v1.11.7"
+    },
+    {
+      "name": "agentic-awesome-skills",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v22.9.0"
+    },
+    {
+      "name": "cinetic",
+      "change": "近 5 天有 Release",
+      "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+    },
+    {
+      "name": "anarlog",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.20"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "label": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "label": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "NotchOne",
+          "url": "https://www.producthunt.com/products/notchone"
+        },
+        {
+          "label": "Fish Audio Realtime1-Mini",
+          "url": "https://www.producthunt.com/products/fish-speech"
+        },
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "label": "jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "label": "anarlog",
+          "url": "https://github.com/fastrepl/anarlog"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "jcode",
+      "source": "GitHub",
+      "why": "+180 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/1jehuang/jcode"
+    },
+    {
+      "rank": 2,
+      "name": "agentic-awesome-skills",
+      "source": "GitHub",
+      "why": "+613 stars / today；成熟项目 · 340 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 jcode 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/1jehuang/jcode",
+      "linkLabel": "打开 jcode"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 27,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-21T13:43:35+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 27 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-21/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
