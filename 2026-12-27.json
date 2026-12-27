@@ -1,0 +1,840 @@
+{
+  "meta": {
+    "date": "2026-12-27",
+    "weekday": "星期日",
+    "edition": "LIVE · 20261227",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-27 13:49 CST",
+    "capturedAt": "2026-12-27T13:49:21+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 future-agi。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "future-agi",
+          "url": "https://github.com/future-agi/future-agi"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，4 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "future-agi",
+          "url": "https://github.com/future-agi/future-agi"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "future-agi",
+          "url": "https://github.com/future-agi/future-agi"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "4",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "27/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "agent-sprite-forge 是当前增长最明显的公开信号。",
+      "evidence": "+512 stars / today",
+      "sources": [
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 87,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Google Stitch Skills · PH 发布 1 天。",
+      "sources": [
+        {
+          "label": "Google Stitch Skills",
+          "url": "https://www.producthunt.com/products/stitch-by-google"
+        },
+        {
+          "label": "Vercel Racing Club",
+          "url": "https://www.producthunt.com/products/vercel"
+        },
+        {
+          "label": "Loglane",
+          "url": "https://www.producthunt.com/products/polylane"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 4 个实质更新；最高信号为 open-code-review · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "future-agi",
+          "url": "https://github.com/future-agi/future-agi"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 86,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+512 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Google Stitch Skills · PH 发布 1 天。",
+      "变化信号：确认 4 个实质更新；最高信号为 open-code-review · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "future-agi",
+        "url": "https://github.com/future-agi/future-agi"
+      },
+      {
+        "label": "agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "label": "open-code-review",
+        "url": "https://github.com/alibaba/open-code-review"
+      },
+      {
+        "label": "Horizon",
+        "url": "https://github.com/Thysrael/Horizon"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "future-agi",
+      "owner": "future-agi",
+      "category": "Agent 技能与工具",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "delta": "GitHub Daily Trending #10，近周期新增 906 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+906 stars / today",
+      "heat": 89,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/future-agi/future-agi",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 248,
+          "firstSeenAt": "2026-12-27",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+906 stars / today",
+          "score": 99,
+          "rankDaily": 10,
+          "rankWeekly": null,
+          "starsSince": 906,
+          "snapshotStarDelta": null,
+          "totalStars": 6603
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-27T05:47:39Z",
+          "latestRelease": {
+            "name": "v1.68.2",
+            "tag": "v1.68.2",
+            "publishedAt": "2026-12-25T14:15:46Z",
+            "url": "https://github.com/future-agi/future-agi/releases/tag/v1.68.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-04-23T14:11:31Z",
+        "pushedAt": "2026-12-27T05:47:39Z",
+        "totalStars": 6603,
+        "language": "Python",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "agent-sprite-forge",
+      "owner": "0x0funky",
+      "category": "Agent 技能与工具",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "delta": "GitHub Daily Trending #2，近周期新增 512 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+512 stars / today",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 247 天",
+          "score": 24,
+          "ageDays": 247,
+          "firstSeenAt": "2026-12-26",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+512 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": null,
+          "starsSince": 512,
+          "snapshotStarDelta": 679,
+          "totalStars": 8212
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-26T01:12:57Z",
+          "latestRelease": {
+            "name": "v1.0.2 — Houses that were black on an iPhone",
+            "tag": "v1.0.2",
+            "publishedAt": "2026-12-26T01:13:00Z",
+            "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-04-23T20:52:52Z",
+        "pushedAt": "2026-12-26T01:12:57Z",
+        "totalStars": 8212,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "open-code-review",
+      "owner": "alibaba",
+      "category": "Agent 技能与工具",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "delta": "GitHub Daily Trending #8，近周期新增 433 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+433 stars / today",
+      "heat": 84,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/alibaba/open-code-review",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 223 天",
+          "score": 24,
+          "ageDays": 223,
+          "firstSeenAt": "2026-11-28",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+433 stars / today",
+          "score": 97,
+          "rankDaily": 8,
+          "rankWeekly": null,
+          "starsSince": 433,
+          "snapshotStarDelta": 627,
+          "totalStars": 61982
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-27T04:48:11Z",
+          "latestRelease": {
+            "name": "v1.15.3",
+            "tag": "v1.15.3",
+            "publishedAt": "2026-12-27T05:03:41Z",
+            "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.15.3"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-05-18T02:16:36Z",
+        "pushedAt": "2026-12-27T04:48:11Z",
+        "totalStars": 61982,
+        "language": "Go",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "Horizon",
+      "owner": "Thysrael",
+      "category": "Agent 技能与工具",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "delta": "GitHub Daily Trending #1，近周期新增 1,276 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,276 stars / today",
+      "heat": 83,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 310 天",
+          "score": 24,
+          "ageDays": 310,
+          "firstSeenAt": "2026-12-25",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,276 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": 9,
+          "starsSince": 1276,
+          "snapshotStarDelta": null,
+          "totalStars": 19896
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 3 天有 Release",
+          "score": 80,
+          "material": true,
+          "pushedAt": "2026-12-27T02:41:33Z",
+          "latestRelease": {
+            "name": "v2.0.0: Custom Profiles",
+            "tag": "v2.0.0",
+            "publishedAt": "2026-12-24T07:45:41Z",
+            "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.0.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-20T08:22:45Z",
+        "pushedAt": "2026-12-27T02:41:33Z",
+        "totalStars": 19896,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "category": "Agent 技能与工具",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "delta": "GitHub Daily Trending #3，近周期新增 1,299 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,299 stars / today",
+      "heat": 79,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 392 天",
+          "score": 24,
+          "ageDays": 392,
+          "firstSeenAt": "2026-12-23",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,299 stars / today",
+          "score": 100,
+          "rankDaily": 3,
+          "rankWeekly": null,
+          "starsSince": 1299,
+          "snapshotStarDelta": 1244,
+          "totalStars": 173249
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-26T16:07:47Z",
+          "latestRelease": {
+            "name": "v2.15.0",
+            "tag": "v2.15.0",
+            "publishedAt": "2026-08-13T17:10:40Z",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-11-30T11:36:31Z",
+        "pushedAt": "2026-12-26T16:07:47Z",
+        "totalStars": 173249,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "demolab",
+      "owner": "google-gemini",
+      "category": "Agent 技能与工具",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "delta": "GitHub Daily Trending #9，近周期新增 740 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+740 stars / today",
+      "heat": 76,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/google-gemini/demolab",
+      "status": "热度异动",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 68 天",
+          "score": 24,
+          "ageDays": 68,
+          "firstSeenAt": "2026-12-25",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+740 stars / today",
+          "score": 99,
+          "rankDaily": 9,
+          "rankWeekly": null,
+          "starsSince": 740,
+          "snapshotStarDelta": 572,
+          "totalStars": 10885
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 3 天活跃",
+          "score": 48,
+          "material": false,
+          "pushedAt": "2026-12-24T15:00:21Z",
+          "latestRelease": null
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-10-20T10:05:59Z",
+        "pushedAt": "2026-12-24T15:00:21Z",
+        "totalStars": 10885,
+        "language": "JavaScript",
+        "license": "Apache-2.0"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Vercel Racing Club",
+      "maker": "Kate Ramakaieva",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Race against drivers trained by leading AI models",
+      "signal": "公开 Feed 于 2026-12-26 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 73,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/vercel",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 3 天",
+          "score": 77,
+          "ageDays": 3,
+          "firstSeenAt": "2026-12-26",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 1 位",
+          "score": 78,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-23T11:42:12-08:00",
+          "updatedAt": "2026-12-26T20:05:56-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-23T11:42:12-08:00",
+        "updatedAt": "2026-12-26T20:05:56-08:00",
+        "feedRank": 1
+      }
+    },
+    {
+      "name": "Loglane",
+      "maker": "fmerian",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Free Open Source observability for you and your agents",
+      "signal": "公开 Feed 于 2026-12-26 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 72,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/polylane",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 3 天",
+          "score": 77,
+          "ageDays": 3,
+          "firstSeenAt": "2026-12-06",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-23T08:50:35-08:00",
+          "updatedAt": "2026-12-26T21:38:38-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-23T08:50:35-08:00",
+        "updatedAt": "2026-12-26T21:38:38-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "Google Stitch Skills",
+      "maker": "Shivam👾",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Give AI coding agents the power of Google Stitch",
+      "signal": "公开 Feed 于 2026-12-26 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 72,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-27",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 4 位",
+          "score": 69,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-25T11:48:52-08:00",
+          "updatedAt": "2026-12-26T21:27:47-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-25T11:48:52-08:00",
+        "updatedAt": "2026-12-26T21:27:47-08:00",
+        "feedRank": 4
+      }
+    },
+    {
+      "name": "Second Brain for AI 4.2",
+      "maker": "fmerian",
+      "category": "知识与记忆",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "One open-source memory for Claude, ChatGPT and Cursor",
+      "signal": "公开 Feed 于 2026-12-26 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 66,
+      "opportunity": "让用户能够查看、修正、授权和删除长期记忆，而不只是提升召回率。",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 4 天",
+          "score": 72,
+          "ageDays": 4,
+          "firstSeenAt": "2026-12-27",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-22T20:26:12-08:00",
+          "updatedAt": "2026-12-26T21:48:26-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-22T20:26:12-08:00",
+        "updatedAt": "2026-12-26T21:48:26-08:00",
+        "feedRank": 5
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "future-agi",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/future-agi/future-agi/releases/tag/v1.68.2"
+    },
+    {
+      "name": "agent-sprite-forge",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.2"
+    },
+    {
+      "name": "open-code-review",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.15.3"
+    },
+    {
+      "name": "Horizon",
+      "change": "近 3 天有 Release",
+      "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.0.0"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "future-agi",
+          "url": "https://github.com/future-agi/future-agi"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Google Stitch Skills",
+          "url": "https://www.producthunt.com/products/stitch-by-google"
+        },
+        {
+          "label": "Vercel Racing Club",
+          "url": "https://www.producthunt.com/products/vercel"
+        },
+        {
+          "label": "Loglane",
+          "url": "https://www.producthunt.com/products/polylane"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "future-agi",
+          "url": "https://github.com/future-agi/future-agi"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "future-agi",
+      "source": "GitHub",
+      "why": "+906 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/future-agi/future-agi"
+    },
+    {
+      "rank": 2,
+      "name": "agent-sprite-forge",
+      "source": "GitHub",
+      "why": "+512 stars / today；成熟项目 · 247 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 future-agi 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/future-agi/future-agi",
+      "linkLabel": "打开 future-agi"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 27,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-27T13:49:21+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 27 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-27/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
