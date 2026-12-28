@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-28",
+    "weekday": "星期一",
+    "edition": "LIVE · 20261228",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-28 14:40 CST",
+    "capturedAt": "2026-12-28T14:40:44+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 Horizon。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "4 个信号属于近 14 天新建或发布，6 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "4",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "6",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "Horizon 是当前增长最明显的公开信号。",
+      "evidence": "+1,579 stars / today",
+      "sources": [
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 87,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：Learning Loop Lab · PH 发布 1 天。",
+      "sources": [
+        {
+          "label": "Learning Loop Lab",
+          "url": "https://www.producthunt.com/products/learning-loop-lab"
+        },
+        {
+          "label": "KineForge Walker",
+          "url": "https://www.producthunt.com/products/kineforge-walker"
+        },
+        {
+          "label": "ElevenLabs Voice Design v4",
+          "url": "https://www.producthunt.com/products/elevenlabs"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 6 个实质更新；最高信号为 Horizon · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "MinerU",
+          "url": "https://github.com/opendatalab/MinerU"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 86,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+1,579 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：Learning Loop Lab · PH 发布 1 天。",
+      "变化信号：确认 6 个实质更新；最高信号为 Horizon · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "Horizon",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "label": "agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "label": "Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach"
+      },
+      {
+        "label": "MinerU",
+        "url": "https://github.com/opendatalab/MinerU"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "Horizon",
+      "owner": "Thysrael",
+      "category": "Agent 技能与工具",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "delta": "GitHub Daily Trending #1，近周期新增 1,579 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,579 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 311 天",
+          "score": 24,
+          "ageDays": 311,
+          "firstSeenAt": "2026-12-25",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,579 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": 4,
+          "starsSince": 1579,
+          "snapshotStarDelta": 1729,
+          "totalStars": 21625
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-28T03:37:45Z",
+          "latestRelease": {
+            "name": "v2.1.0: Bluesky, GitHub Trending & WeCom Delivery",
+            "tag": "v2.1.0",
+            "publishedAt": "2026-12-28T03:11:24Z",
+            "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.1.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-20T08:22:45Z",
+        "pushedAt": "2026-12-28T03:37:45Z",
+        "totalStars": 21625,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "agent-sprite-forge",
+      "owner": "0x0funky",
+      "category": "Agent 技能与工具",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "delta": "GitHub Daily Trending #2，近周期新增 770 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+770 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 248 天",
+          "score": 24,
+          "ageDays": 248,
+          "firstSeenAt": "2026-12-26",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+770 stars / today",
+          "score": 100,
+          "rankDaily": 2,
+          "rankWeekly": null,
+          "starsSince": 770,
+          "snapshotStarDelta": 1329,
+          "totalStars": 9541
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-27T16:57:19Z",
+          "latestRelease": {
+            "name": "v1.1.2 — What each AI can do, and a README one can read",
+            "tag": "v1.1.2",
+            "publishedAt": "2026-12-27T16:57:22Z",
+            "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-04-23T20:52:52Z",
+        "pushedAt": "2026-12-27T16:57:19Z",
+        "totalStars": 9541,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "Agent-Reach",
+      "owner": "Panniantong",
+      "category": "Agent 技能与工具",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "delta": "GitHub Daily Trending #3，近周期新增 1,913 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,913 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 307,
+          "firstSeenAt": "2026-12-28",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,913 stars / today",
+          "score": 100,
+          "rankDaily": 3,
+          "rankWeekly": null,
+          "starsSince": 1913,
+          "snapshotStarDelta": null,
+          "totalStars": 127420
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 6 天有 Release",
+          "score": 68,
+          "material": true,
+          "pushedAt": "2026-12-24T13:38:02Z",
+          "latestRelease": {
+            "name": "v1.6.3",
+            "tag": "v1.6.3",
+            "publishedAt": "2026-12-22T08:48:39Z",
+            "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-24T02:10:24Z",
+        "pushedAt": "2026-12-24T13:38:02Z",
+        "totalStars": 127420,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "MinerU",
+      "owner": "opendatalab",
+      "category": "Agent 技能与工具",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "delta": "GitHub Daily Trending #6，近周期新增 963 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+963 stars / today",
+      "heat": 85,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/opendatalab/MinerU",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 1033 天",
+          "score": 24,
+          "ageDays": 1033,
+          "firstSeenAt": "2026-12-27",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+963 stars / today",
+          "score": 100,
+          "rankDaily": 6,
+          "rankWeekly": null,
+          "starsSince": 963,
+          "snapshotStarDelta": 1013,
+          "totalStars": 87530
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-28T06:36:16Z",
+          "latestRelease": {
+            "name": "MinerU 4.5.6",
+            "tag": "mineru-4.5.6-released",
+            "publishedAt": "2026-12-26T20:15:16Z",
+            "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2024-02-29T08:52:34Z",
+        "pushedAt": "2026-12-28T06:36:16Z",
+        "totalStars": 87530,
+        "language": "Python",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "Moltskin-Browser",
+      "owner": "yushui2022",
+      "category": "Agent 技能与工具",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "delta": "GitHub Daily Trending #9，近周期新增 227 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+227 stars / today",
+      "heat": 84,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 64,
+          "firstSeenAt": "2026-12-28",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+227 stars / today",
+          "score": 89,
+          "rankDaily": 9,
+          "rankWeekly": null,
+          "starsSince": 227,
+          "snapshotStarDelta": null,
+          "totalStars": 1388
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-28T06:03:48Z",
+          "latestRelease": {
+            "name": "Moltskin v1.0.20 (Chromium 159.0.8154.113 · v119 40/40 Stealth Kernel · Custom Pre-Proxy & Clash Import)",
+            "tag": "v1.0.20",
+            "publishedAt": "2026-12-27T14:56:32Z",
+            "url": "https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.20"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-10-25T15:39:06Z",
+        "pushedAt": "2026-12-28T06:03:48Z",
+        "totalStars": 1388,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "linkedin-skills",
+      "owner": "sergebulaev",
+      "category": "Agent 技能与工具",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "delta": "GitHub Daily Trending #4，近周期新增 675 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+675 stars / today",
+      "heat": 83,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 257 天",
+          "score": 24,
+          "ageDays": 257,
+          "firstSeenAt": "2026-12-27",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+675 stars / today",
+          "score": 100,
+          "rankDaily": 4,
+          "rankWeekly": null,
+          "starsSince": 675,
+          "snapshotStarDelta": 906,
+          "totalStars": 8301
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 4 天有 Release",
+          "score": 76,
+          "material": true,
+          "pushedAt": "2026-12-23T18:12:59Z",
+          "latestRelease": {
+            "name": "v1.1.33",
+            "tag": "v1.1.33",
+            "publishedAt": "2026-12-23T18:13:00Z",
+            "url": "https://github.com/sergebulaev/linkedin-skills/releases/tag/v1.1.33"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-04-14T16:35:45Z",
+        "pushedAt": "2026-12-23T18:12:59Z",
+        "totalStars": 8301,
+        "language": "Python",
+        "license": "MIT"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "KineForge Walker",
+      "maker": "Illia Ovcharenko",
+      "category": "浏览器 Agent",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Watch a small robot learn to walk, live in your browser",
+      "signal": "公开 Feed 于 2026-12-27 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 73,
+      "opportunity": "围绕单一高频网页流程增加权限边界、失败恢复与人工接管。",
+      "url": "https://www.producthunt.com/products/kineforge-walker",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-28",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-26T00:33:41-08:00",
+          "updatedAt": "2026-12-27T22:24:11-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-26T00:33:41-08:00",
+        "updatedAt": "2026-12-27T22:24:11-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "ElevenLabs Voice Design v4",
+      "maker": "Shivam👾",
+      "category": "内容生成",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Create realistic AI voices from a simple text description",
+      "signal": "公开 Feed 于 2026-12-27 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 72,
+      "opportunity": "把生成能力嵌入已有创作流程，并用素材管理和协作降低切换成本。",
+      "url": "https://www.producthunt.com/products/elevenlabs",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 3 位",
+          "score": 72,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-26T00:17:42-08:00",
+          "updatedAt": "2026-12-27T22:37:57-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-26T00:17:42-08:00",
+        "updatedAt": "2026-12-27T22:37:57-08:00",
+        "feedRank": 3
+      }
+    },
+    {
+      "name": "T3 Code v0.1.18",
+      "maker": "Nico Lumma",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Run all your coding agents from one open source app",
+      "signal": "公开 Feed 于 2026-12-27 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 69,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-28",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-26T00:41:55-08:00",
+          "updatedAt": "2026-12-27T22:37:57-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-26T00:41:55-08:00",
+        "updatedAt": "2026-12-27T22:37:57-08:00",
+        "feedRank": 5
+      }
+    },
+    {
+      "name": "Learning Loop Lab",
+      "maker": "Nguyen Anh Duc",
+      "category": "AI 应用",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "AI with moving diagrams",
+      "signal": "公开 Feed 于 2026-12-27 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 69,
+      "opportunity": "聚焦一个频繁发生、结果可核验的任务，而不是扩张成通用聊天入口。",
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 1 天",
+          "score": 87,
+          "ageDays": 1,
+          "firstSeenAt": "2026-12-28",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 6 位",
+          "score": 63,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-26T10:28:51-08:00",
+          "updatedAt": "2026-12-27T22:22:49-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-26T10:28:51-08:00",
+        "updatedAt": "2026-12-27T22:22:49-08:00",
+        "feedRank": 6
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "Horizon",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.1.0"
+    },
+    {
+      "name": "agent-sprite-forge",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2"
+    },
+    {
+      "name": "Agent-Reach",
+      "change": "近 6 天有 Release",
+      "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3"
+    },
+    {
+      "name": "MinerU",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "Learning Loop Lab",
+          "url": "https://www.producthunt.com/products/learning-loop-lab"
+        },
+        {
+          "label": "KineForge Walker",
+          "url": "https://www.producthunt.com/products/kineforge-walker"
+        },
+        {
+          "label": "ElevenLabs Voice Design v4",
+          "url": "https://www.producthunt.com/products/elevenlabs"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "MinerU",
+          "url": "https://github.com/opendatalab/MinerU"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "Horizon",
+      "source": "GitHub",
+      "why": "+1,579 stars / today；成熟项目 · 311 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "rank": 2,
+      "name": "agent-sprite-forge",
+      "source": "GitHub",
+      "why": "+770 stars / today；成熟项目 · 248 天。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 Horizon 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/Thysrael/Horizon",
+      "linkLabel": "打开 Horizon"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-28T14:40:44+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-28/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}

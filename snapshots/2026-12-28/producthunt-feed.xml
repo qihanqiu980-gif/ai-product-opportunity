@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en-US" xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:www.producthunt.com,2005:/feed?category=neobanks</id>
+  <link rel="alternate" type="text/html" href="https://www.producthunt.com"/>
+  <link rel="self" type="application/atom+xml" href="https://www.producthunt.com/feed?category=neobanks"/>
+  <title>Product Hunt — The best new products, every day</title>
+  <updated>2026-12-27T00:01:00-08:00</updated>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1384126</id>
+    <published>2026-12-26T08:46:28-08:00</published>
+    <updated>2026-12-27T22:25:40-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/whatthefuck-in"/>
+    <title>whatthefuck.in</title>
+    <content type="html">          &lt;p&gt;
+            Everyday things, cut in half. A new chart every day.
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/whatthefuck-in?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1384126?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Jenil Bhalala</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1383478</id>
+    <published>2026-12-26T00:33:41-08:00</published>
+    <updated>2026-12-27T22:24:11-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/kineforge-walker"/>
+    <title>KineForge Walker</title>
+    <content type="html">          &lt;p&gt;
+            Watch a small robot learn to walk, live in your browser
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/kineforge-walker?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1383478?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Illia Ovcharenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1383461</id>
+    <published>2026-12-26T00:17:42-08:00</published>
+    <updated>2026-12-27T22:37:57-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/elevenlabs"/>
+    <title>ElevenLabs Voice Design v4</title>
+    <content type="html">          &lt;p&gt;
+            Create realistic AI voices from a simple text description
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1383461?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Shivam👾</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1384887</id>
+    <published>2026-12-26T21:57:05-08:00</published>
+    <updated>2026-12-27T22:37:57-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/tower-of-hn"/>
+    <title>Tower of HN</title>
+    <content type="html">          &lt;p&gt;
+            Walk into Hacker News and hear the comments out loud
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1384887?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Rounak Datta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1383495</id>
+    <published>2026-12-26T00:41:55-08:00</published>
+    <updated>2026-12-27T22:37:57-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/t3-code"/>
+    <title>T3 Code v0.1.18</title>
+    <content type="html">          &lt;p&gt;
+            Run all your coding agents from one open source app
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1383495?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Nico Lumma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1384281</id>
+    <published>2026-12-26T10:28:51-08:00</published>
+    <updated>2026-12-27T22:22:49-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/learning-loop-lab"/>
+    <title>Learning Loop Lab</title>
+    <content type="html">          &lt;p&gt;
+            AI with moving diagrams
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/learning-loop-lab?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1384281?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Nguyen Anh Duc</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1363354</id>
+    <published>2026-12-15T06:40:36-08:00</published>
+    <updated>2026-12-27T22:07:06-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/canva"/>
+    <title>Canva Dream Lab</title>
+    <content type="html">          &lt;p&gt;
+            Canva's rebuilt AI studio for image, video and audio
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/canva?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1363354?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Rohan Chaubey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1384116</id>
+    <published>2026-12-26T08:39:03-08:00</published>
+    <updated>2026-12-27T22:22:37-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/traversal-remote-desktop"/>
+    <title>Traversal: Remote Desktop</title>
+    <content type="html">          &lt;p&gt;
+            Remote Desktop for Mac on iPhone
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/traversal-remote-desktop?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1384116?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>nicholas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1380003</id>
+    <published>2026-12-23T21:17:01-08:00</published>
+    <updated>2026-12-27T22:37:57-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/hunyuan-a13b"/>
+    <title>Hy4.1-flash</title>
+    <content type="html">          &lt;p&gt;
+            Tencent's cost-efficient 220B model, 1M context, with vision
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1380003?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Rohan Chaubey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1383496</id>
+    <published>2026-12-26T00:41:59-08:00</published>
+    <updated>2026-12-27T22:38:35-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/reverse-api-engineer"/>
+    <title>Reverse API Engineer</title>
+    <content type="html">          &lt;p&gt;
+            Turn websites into typed API clients
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1383496?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Nico Lumma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1384790</id>
+    <published>2026-12-26T20:13:34-08:00</published>
+    <updated>2026-12-27T22:24:27-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/blood-browser"/>
+    <title>Blood Browser</title>
+    <content type="html">          &lt;p&gt;
+            A 26 MB headless browser written from scratch in Blood
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1384790?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Yahia Bakour</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1343153</id>
+    <published>2026-12-04T02:05:39-08:00</published>
+    <updated>2026-12-27T22:38:36-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/product-hunt-wrapped-2025"/>
+    <title>Product Hunt Wrapped 2026</title>
+    <content type="html">          &lt;p&gt;
+            Your year as a maker on Product Hunt, as a story
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/product-hunt-wrapped-2025?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1343153?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>fmerian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1381680</id>
+    <published>2026-12-24T20:18:39-08:00</published>
+    <updated>2026-12-27T22:36:30-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/solidcraft"/>
+    <title>SolidCraft</title>
+    <content type="html">          &lt;p&gt;
+            Open-source 3D CAD for you and your coding agent
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/solidcraft?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1381680?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Zac Zuo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379261</id>
+    <published>2026-12-23T08:50:35-08:00</published>
+    <updated>2026-12-27T21:37:06-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/polylane"/>
+    <title>Loglane</title>
+    <content type="html">          &lt;p&gt;
+            Free Open Source observability for you and your agents
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/polylane?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379261?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>fmerian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1382296</id>
+    <published>2026-12-25T04:39:59-08:00</published>
+    <updated>2026-12-27T22:19:02-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/google-flow"/>
+    <title>Google Flow Agent</title>
+    <content type="html">          &lt;p&gt;
+            Make a 60-second video with voice and music in one chat
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1382296?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Kshitij Mishra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1375472</id>
+    <published>2026-12-21T12:51:09-08:00</published>
+    <updated>2026-12-27T22:10:27-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/openai"/>
+    <title>GPT-6.2 Cyber</title>
+    <content type="html">          &lt;p&gt;
+            OpenAI's security model for exploits, patches and binaries
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1375472?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Rohan Chaubey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1382806</id>
+    <published>2026-12-25T11:48:52-08:00</published>
+    <updated>2026-12-27T21:36:14-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/stitch-by-google"/>
+    <title>Google Stitch Skills</title>
+    <content type="html">          &lt;p&gt;
+            Give AI coding agents the power of Google Stitch
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/stitch-by-google?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1382806?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Shivam👾</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1293188</id>
+    <published>2026-10-26T03:28:19-07:00</published>
+    <updated>2026-12-27T13:46:11-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/thinkrail"/>
+    <title>ThinkRail</title>
+    <content type="html">          &lt;p&gt;
+            the agentic IDE that gets better every time you use it
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/thinkrail?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1293188?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Maciej Gorywoda </name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1363725</id>
+    <published>2026-12-15T09:55:40-08:00</published>
+    <updated>2026-12-27T22:28:10-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/figma"/>
+    <title>Figma for ChatGPT</title>
+    <content type="html">          &lt;p&gt;
+            Design, spec and hand off to code without leaving ChatGPT
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/figma?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1363725?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Rohan Chaubey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1377989</id>
+    <published>2026-12-22T20:26:12-08:00</published>
+    <updated>2026-12-27T22:37:16-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/second-brain-cloudflare"/>
+    <title>Second Brain for AI 4.2</title>
+    <content type="html">          &lt;p&gt;
+            One open-source memory for Claude, ChatGPT and Cursor
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1377989?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>fmerian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379473</id>
+    <published>2026-12-23T11:42:12-08:00</published>
+    <updated>2026-12-27T13:45:45-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/vercel"/>
+    <title>Vercel Racing Club</title>
+    <content type="html">          &lt;p&gt;
+            Race against drivers trained by leading AI models
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/vercel?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379473?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Kate Ramakaieva</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1381071</id>
+    <published>2026-12-24T08:55:54-08:00</published>
+    <updated>2026-12-27T20:18:23-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/comilla"/>
+    <title>Comilla</title>
+    <content type="html">          &lt;p&gt;
+            Type on your Mac by moving your lips, no microphone
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/comilla?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1381071?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Ignacio</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1380796</id>
+    <published>2026-12-24T05:52:45-08:00</published>
+    <updated>2026-12-27T13:12:41-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/elevencreative-by-elevenlabs"/>
+    <title>Apps in ElevenCreative</title>
+    <content type="html">          &lt;p&gt;
+            Turn the creative work you repeat into a one-click tool
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/elevencreative-by-elevenlabs?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1380796?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Kshitij Mishra</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1360262</id>
+    <published>2026-12-13T21:37:11-08:00</published>
+    <updated>2026-12-26T22:10:52-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/fixa-dev"/>
+    <title>Fixa 2.0</title>
+    <content type="html">          &lt;p&gt;
+            Assign it work like a teammate, get back a pull request
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/fixa-dev?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1360262?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Etai Gabbai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1361145</id>
+    <published>2026-12-14T06:08:15-08:00</published>
+    <updated>2026-12-27T18:29:23-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/pushary"/>
+    <title>Pushary for Partners</title>
+    <content type="html">          &lt;p&gt;
+            Bring users back when your AI agent needs their OK
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/pushary?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1361145?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Rohan Chaubey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1349498</id>
+    <published>2026-12-08T00:01:47-08:00</published>
+    <updated>2026-12-27T20:58:42-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/creature-lab"/>
+    <title>Creature Lab</title>
+    <content type="html">          &lt;p&gt;
+            Turn a robot's fall into a regression test
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/creature-lab?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1349498?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Oney Erge</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1381362</id>
+    <published>2026-12-24T13:16:34-08:00</published>
+    <updated>2026-12-27T06:38:56-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/hey-mint"/>
+    <title>Hey Mint</title>
+    <content type="html">          &lt;p&gt;
+            Open-source voice assistant that lives in your Mac's notch
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/hey-mint?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1381362?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Shiv Awasthi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1368903</id>
+    <published>2026-12-17T22:16:02-08:00</published>
+    <updated>2026-12-27T21:37:10-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/key-weave"/>
+    <title>Key Weave</title>
+    <content type="html">          &lt;p&gt;
+            Offline two-hand piano accompaniment plugin (VST3/AU)
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/key-weave?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1368903?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Hannes Software</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1365815</id>
+    <published>2026-12-16T09:46:47-08:00</published>
+    <updated>2026-12-27T20:46:42-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/langchain"/>
+    <title>LangChain raven-1</title>
+    <content type="html">          &lt;p&gt;
+            Evaluate agent trajectories with answers tied to evidence
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/langchain?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1365815?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Rohan Chaubey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1381076</id>
+    <published>2026-12-24T08:59:58-08:00</published>
+    <updated>2026-12-27T21:36:21-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/bun-4"/>
+    <title>Bun 1.5</title>
+    <content type="html">          &lt;p&gt;
+            Compile TypeScript and JavaScript to native executables
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1381076?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Nico Lumma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1381637</id>
+    <published>2026-12-24T19:25:06-08:00</published>
+    <updated>2026-12-27T10:07:46-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/neutrino-2"/>
+    <title>Neutrino-2</title>
+    <content type="html">          &lt;p&gt;
+            Frontier 26B reasoning in 4.8GB
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/neutrino-2?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1381637?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Zac Zuo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1381025</id>
+    <published>2026-12-24T08:22:47-08:00</published>
+    <updated>2026-12-27T10:57:15-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/vercel"/>
+    <title>Vercel Drives</title>
+    <content type="html">          &lt;p&gt;
+            Persistent file storage for AI agents without a sandbox
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/vercel?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1381025?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Shivam👾</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1378677</id>
+    <published>2026-12-23T02:49:38-08:00</published>
+    <updated>2026-12-27T20:51:31-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/airgen"/>
+    <title>Airgen</title>
+    <content type="html">          &lt;p&gt;
+            Self-improving AI agent teams in your own cloud
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/airgen?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1378677?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Aakash Bhadana</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1374987</id>
+    <published>2026-12-21T07:35:16-08:00</published>
+    <updated>2026-12-27T21:36:32-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/diffkind"/>
+    <title>Diffkind</title>
+    <content type="html">          &lt;p&gt;
+            Catch broken API calls and get draft PRs when APIs change
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/diffkind?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1374987?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Preetham Rangu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1363400</id>
+    <published>2026-12-15T07:10:23-08:00</published>
+    <updated>2026-12-27T02:44:46-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/hunted-space"/>
+    <title>Hunted Space 3</title>
+    <content type="html">          &lt;p&gt;
+            Your Product Hunt HQ: early stats, insights and dashboards
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/hunted-space?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1363400?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Dan Mindru</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1380511</id>
+    <published>2026-12-24T02:32:34-08:00</published>
+    <updated>2026-12-27T21:37:06-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/chatgpt"/>
+    <title>Sound Generation in ChatGPT and Codex</title>
+    <content type="html">          &lt;p&gt;
+            Generate realistic sound for games, videos and animations
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/chatgpt?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1380511?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Shivam👾</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379819</id>
+    <published>2026-12-23T17:44:01-08:00</published>
+    <updated>2026-12-27T17:13:10-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/plainreq"/>
+    <title>PlainReq</title>
+    <content type="html">          &lt;p&gt;
+            Local Git-native .http API client for VS Code &amp; Cursor
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/plainreq?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379819?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Suhwan Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379389</id>
+    <published>2026-12-23T10:21:45-08:00</published>
+    <updated>2026-12-27T15:47:33-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/n8n-io"/>
+    <title>n8n Werk</title>
+    <content type="html">          &lt;p&gt;
+            Run coding agents and bots in one open-source workspace
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379389?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Nico Lumma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379889</id>
+    <published>2026-12-23T19:10:34-08:00</published>
+    <updated>2026-12-27T09:34:25-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/skylight-5"/>
+    <title>Skylight</title>
+    <content type="html">          &lt;p&gt;
+            The best open source dynamic island for Windows, Mac &amp; Linux
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/skylight-5?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379889?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Prom Sereyreaksa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379380</id>
+    <published>2026-12-23T10:15:22-08:00</published>
+    <updated>2026-12-27T15:46:05-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/the-weather-channel"/>
+    <title>Flights by The Weather Channel</title>
+    <content type="html">          &lt;p&gt;
+            Know why your flight is late, not only that it is
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/the-weather-channel?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379380?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Nicholas Brazil</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1378929</id>
+    <published>2026-12-23T05:19:59-08:00</published>
+    <updated>2026-12-27T14:57:58-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/opensurgery"/>
+    <title>OpenSurgery</title>
+    <content type="html">          &lt;p&gt;
+            Take over a simulated gallbladder operation in your browser
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/opensurgery?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1378929?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Samar Ali Hussain</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1378063</id>
+    <published>2026-12-22T21:20:00-08:00</published>
+    <updated>2026-12-25T23:38:39-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/prismfold"/>
+    <title>Prismfold</title>
+    <content type="html">          &lt;p&gt;
+            A kaleidoscope camera you play by folding your iPhone
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/prismfold?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1378063?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Kenan Atmaca</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1378106</id>
+    <published>2026-12-22T21:49:32-08:00</published>
+    <updated>2026-12-27T09:25:58-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/chatgpt"/>
+    <title>ChatGPT Dot for Meetings</title>
+    <content type="html">          &lt;p&gt;
+            An AI meeting assistant that acts on your next steps
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/chatgpt?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1378106?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Shivam👾</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379336</id>
+    <published>2026-12-23T09:44:23-08:00</published>
+    <updated>2026-12-27T12:30:55-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/roblox"/>
+    <title>Roblox Build</title>
+    <content type="html">          &lt;p&gt;
+            Describe a game and Roblox builds it, right on your phone
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/roblox?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379336?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Chris Messina</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379387</id>
+    <published>2026-12-23T10:20:09-08:00</published>
+    <updated>2026-12-25T23:46:21-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/railway-2"/>
+    <title>Railway Express</title>
+    <content type="html">          &lt;p&gt;
+            Give every coding agent its own copy of your cloud stack
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/railway-2?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379387?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Nico Lumma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379382</id>
+    <published>2026-12-23T10:16:17-08:00</published>
+    <updated>2026-12-26T21:11:35-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/dji-live-bridge"/>
+    <title>Stream My Drone</title>
+    <content type="html">          &lt;p&gt;
+            Live stream your DJI drone from your phone, no computer
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/dji-live-bridge?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379382?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Taner Özel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379497</id>
+    <published>2026-12-23T12:02:40-08:00</published>
+    <updated>2026-12-26T22:46:10-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/clips-collect"/>
+    <title>Clips Collect</title>
+    <content type="html">          &lt;p&gt;
+            Chord diagrams that sync to your guitar videos
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/clips-collect?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379497?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Cenk Gören</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379328</id>
+    <published>2026-12-23T09:39:21-08:00</published>
+    <updated>2026-12-27T17:14:15-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"/>
+    <title>21st</title>
+    <content type="html">          &lt;p&gt;
+            Teach your coding agent your design taste
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379328?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Serafim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1379516</id>
+    <published>2026-12-23T12:16:52-08:00</published>
+    <updated>2026-12-27T15:47:51-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/fastdive"/>
+    <title>Fastdive</title>
+    <content type="html">          &lt;p&gt;
+            Talk to your Mac: it sees your screen and does the work
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/fastdive?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1379516?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>Anish Kr Singh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1375260</id>
+    <published>2026-12-21T10:15:49-08:00</published>
+    <updated>2026-12-27T12:21:59-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/git-gp"/>
+    <title>git.gp</title>
+    <content type="html">          &lt;p&gt;
+            Turn your GitHub commits into a racing game
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/git-gp?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1375260?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    <author>
+      <name>fmerian</name>
+    </author>
+  </entry>
+</feed>
