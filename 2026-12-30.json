@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "date": "2026-12-30",
+    "weekday": "星期三",
+    "edition": "LIVE · 20261230",
+    "title": "AI 产品机会日报",
+    "subtitle": "从新鲜度、动量与实质变化识别可验证机会",
+    "generatedAt": "2026-12-30 14:34 CST",
+    "capturedAt": "2026-12-30T14:34:14+08:00",
+    "isDemo": false,
+    "collectionMode": "live",
+    "collectionLabel": "实时采集"
+  },
+  "brief": [
+    {
+      "label": "技术供给",
+      "text": "当前公开信号主要集中在“Agent 技能与工具”，最高动量来自 raea。",
+      "emphasis": "Agent 技能与工具",
+      "sources": [
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    },
+    {
+      "label": "三轴判断",
+      "text": "3 个信号属于近 14 天新建或发布，5 个确认存在实质变化；其余按动量或持续热门处理。",
+      "emphasis": "实质变化",
+      "sources": [
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    },
+    {
+      "label": "今日判断",
+      "text": "优先验证围绕“Agent 技能与工具”的窄场景产品，不把总 Star 数直接当成今日机会。",
+      "emphasis": "窄场景产品",
+      "sources": [
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "今日信号",
+      "value": "10",
+      "note": "6 GitHub · 4 产品",
+      "href": "#discoveries"
+    },
+    {
+      "label": "近 14 天新建 / 发布",
+      "value": "3",
+      "note": "GitHub 创建 · PH 发布",
+      "href": "#discoveries"
+    },
+    {
+      "label": "实质更新",
+      "value": "5",
+      "note": "Release / 明确发布",
+      "href": "#updates"
+    },
+    {
+      "label": "历史基线",
+      "value": "28/30",
+      "note": "本地每日快照",
+      "href": "#coverage"
+    }
+  ],
+  "trendSignals": [
+    {
+      "rank": 1,
+      "name": "动量上升",
+      "score": 100,
+      "summary": "raea 是当前增长最明显的公开信号。",
+      "evidence": "+295 stars / today",
+      "sources": [
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "新建、发布与首次捕获",
+      "score": 82,
+      "summary": "把仓库创建、Product Hunt 发布与首次进入本地监控分开。",
+      "evidence": "当前最高新鲜度信号：TinyASR by Telegram · PH 发布 2 天。",
+      "sources": [
+        {
+          "label": "TinyASR by Telegram",
+          "url": "https://www.producthunt.com/products/telegram-messenger"
+        },
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "实质变化",
+      "score": 92,
+      "summary": "Release 与明确产品更新优先于普通代码推送。",
+      "evidence": "确认 5 个实质更新；最高信号为 raea · 近 0 天有 Release。",
+      "sources": [
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ]
+    }
+  ],
+  "opportunity": {
+    "eyebrow": "今日优先机会",
+    "title": "围绕Agent 技能与工具的可审计垂直工作流",
+    "thesis": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+    "score": 89,
+    "confidence": "中高置信",
+    "whyNow": [
+      "最高动量信号：+295 stars / today",
+      "新鲜度信号：当前最高新鲜度信号：TinyASR by Telegram · PH 发布 2 天。",
+      "变化信号：确认 5 个实质更新；最高信号为 raea · 近 0 天有 Release。"
+    ],
+    "nextMove": "先选择一个每天重复发生、结果可核验的任务，用 7 天记录节省时间、失败率与人工接管次数。",
+    "sources": [
+      {
+        "label": "raea",
+        "url": "https://github.com/shinyobjectz/raea"
+      },
+      {
+        "label": "impeccable",
+        "url": "https://github.com/pbakaus/impeccable"
+      },
+      {
+        "label": "agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "label": "Horizon",
+        "url": "https://github.com/Thysrael/Horizon"
+      }
+    ]
+  },
+  "github": [
+    {
+      "name": "raea",
+      "owner": "shinyobjectz",
+      "category": "Agent 技能与工具",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "delta": "GitHub Daily Trending #5，近周期新增 295 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+295 stars / today",
+      "heat": 92,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/shinyobjectz/raea",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 72,
+          "firstSeenAt": "2026-12-30",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+295 stars / today",
+          "score": 100,
+          "rankDaily": 5,
+          "rankWeekly": null,
+          "starsSince": 295,
+          "snapshotStarDelta": null,
+          "totalStars": 8242
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-30T04:09:48Z",
+          "latestRelease": {
+            "name": "raea 0.3.0",
+            "tag": "v0.3.0",
+            "publishedAt": "2026-12-30T04:04:24Z",
+            "url": "https://github.com/shinyobjectz/raea/releases/tag/v0.3.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-10-18T18:08:48Z",
+        "pushedAt": "2026-12-30T04:09:48Z",
+        "totalStars": 8242,
+        "language": "TypeScript",
+        "license": "NOASSERTION"
+      }
+    },
+    {
+      "name": "impeccable",
+      "owner": "pbakaus",
+      "category": "Agent 技能与工具",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "delta": "GitHub Daily Trending #9，近周期新增 561 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+561 stars / today",
+      "heat": 89,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/pbakaus/impeccable",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 409,
+          "firstSeenAt": "2026-12-30",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+561 stars / today",
+          "score": 97,
+          "rankDaily": 9,
+          "rankWeekly": null,
+          "starsSince": 561,
+          "snapshotStarDelta": null,
+          "totalStars": 133264
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 1 天有 Release",
+          "score": 88,
+          "material": true,
+          "pushedAt": "2026-12-29T15:40:39Z",
+          "latestRelease": {
+            "name": "impeccable engine engine-v0.1.58",
+            "tag": "engine-v0.1.58",
+            "publishedAt": "2026-12-29T14:05:36Z",
+            "url": "https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.58"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2025-11-16T01:52:04Z",
+        "pushedAt": "2026-12-29T15:40:39Z",
+        "totalStars": 133264,
+        "language": "Rust",
+        "license": "Apache-2.0"
+      }
+    },
+    {
+      "name": "agent-sprite-forge",
+      "owner": "0x0funky",
+      "category": "Agent 技能与工具",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "delta": "GitHub Daily Trending #1，近周期新增 2,086 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+2,086 stars / today",
+      "heat": 86,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 250 天",
+          "score": 24,
+          "ageDays": 250,
+          "firstSeenAt": "2026-12-26",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+2,086 stars / today",
+          "score": 100,
+          "rankDaily": 1,
+          "rankWeekly": 4,
+          "starsSince": 2086,
+          "snapshotStarDelta": 2164,
+          "totalStars": 13669
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 0 天有 Release",
+          "score": 92,
+          "material": true,
+          "pushedAt": "2026-12-29T21:19:52Z",
+          "latestRelease": {
+            "name": "v1.2.1 — Twenty-one improvements, sent in by nine people",
+            "tag": "v1.2.1",
+            "publishedAt": "2026-12-29T21:19:55Z",
+            "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.1"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-04-23T20:52:52Z",
+        "pushedAt": "2026-12-29T21:19:52Z",
+        "totalStars": 13669,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "Horizon",
+      "owner": "Thysrael",
+      "category": "Agent 技能与工具",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "delta": "GitHub Daily Trending #3，近周期新增 1,197 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,197 stars / today",
+      "heat": 84,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 313 天",
+          "score": 24,
+          "ageDays": 313,
+          "firstSeenAt": "2026-12-25",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,197 stars / today",
+          "score": 100,
+          "rankDaily": 3,
+          "rankWeekly": 1,
+          "starsSince": 1197,
+          "snapshotStarDelta": 1085,
+          "totalStars": 24107
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 2 天有 Release",
+          "score": 84,
+          "material": true,
+          "pushedAt": "2026-12-30T00:01:23Z",
+          "latestRelease": {
+            "name": "v2.1.0: Bluesky, GitHub Trending & WeCom Delivery",
+            "tag": "v2.1.0",
+            "publishedAt": "2026-12-28T03:11:24Z",
+            "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.1.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-20T08:22:45Z",
+        "pushedAt": "2026-12-30T00:01:23Z",
+        "totalStars": 24107,
+        "language": "Python",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "agent-wechat",
+      "owner": "thisnick",
+      "category": "Agent 技能与工具",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "delta": "GitHub Daily Trending #4，近周期新增 1,877 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+1,877 stars / today",
+      "heat": 83,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "status": "重要更新",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "成熟项目 · 332 天",
+          "score": 24,
+          "ageDays": 332,
+          "firstSeenAt": "2026-12-29",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+1,877 stars / today",
+          "score": 100,
+          "rankDaily": 4,
+          "rankWeekly": null,
+          "starsSince": 1877,
+          "snapshotStarDelta": 1152,
+          "totalStars": 5454
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "近 3 天有 Release",
+          "score": 80,
+          "material": true,
+          "pushedAt": "2026-12-28T11:16:17Z",
+          "latestRelease": {
+            "name": "v4.18.0",
+            "tag": "v4.18.0",
+            "publishedAt": "2026-12-26T23:40:51Z",
+            "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2026-02-01T10:54:54Z",
+        "pushedAt": "2026-12-28T11:16:17Z",
+        "totalStars": 5454,
+        "language": "Rust",
+        "license": "MIT"
+      }
+    },
+    {
+      "name": "ragflow",
+      "owner": "infiniflow",
+      "category": "Agent 技能与工具",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "delta": "GitHub Daily Trending #6，近周期新增 280 stars",
+      "metricLabel": "GitHub Trending · Daily",
+      "metricValue": "+280 stars / today",
+      "heat": 82,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://github.com/infiniflow/ragflow",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 1114,
+          "firstSeenAt": "2026-12-30",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "+280 stars / today",
+          "score": 97,
+          "rankDaily": 6,
+          "rankWeekly": null,
+          "starsSince": 280,
+          "snapshotStarDelta": null,
+          "totalStars": 96841
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日有代码推送",
+          "score": 58,
+          "material": false,
+          "pushedAt": "2026-12-30T06:22:53Z",
+          "latestRelease": {
+            "name": "v1.1.0",
+            "tag": "v1.1.0",
+            "publishedAt": "2026-12-07T11:54:31Z",
+            "url": "https://github.com/infiniflow/ragflow/releases/tag/v1.1.0"
+          }
+        }
+      },
+      "sourceMeta": {
+        "createdAt": "2023-12-12T06:13:13Z",
+        "pushedAt": "2026-12-30T06:22:53Z",
+        "totalStars": 96841,
+        "language": "Go",
+        "license": "Apache-2.0"
+      }
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "TinyASR by Telegram",
+      "maker": "Shruti Tripathi",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Offline speech to text in 75 languages, about 35 MB a model",
+      "signal": "公开 Feed 于 2026-12-29 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 73,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/telegram-messenger",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 2 天",
+          "score": 82,
+          "ageDays": 2,
+          "firstSeenAt": "2026-12-30",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 2 位",
+          "score": 75,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-28T04:18:27-08:00",
+          "updatedAt": "2026-12-29T21:15:59-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-28T04:18:27-08:00",
+        "updatedAt": "2026-12-29T21:15:59-08:00",
+        "feedRank": 2
+      }
+    },
+    {
+      "name": "Neuralis",
+      "maker": "Ádám Alexander",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Self-hosted AI operating system for your team and agents",
+      "signal": "公开 Feed 于 2026-12-29 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 62,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/neuralis",
+      "status": "今日首次捕获",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "今日首次捕获",
+          "score": 58,
+          "ageDays": 43,
+          "firstSeenAt": "2026-12-30",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 5 位",
+          "score": 66,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-11-17T06:25:32-08:00",
+          "updatedAt": "2026-12-29T22:29:21-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-11-17T06:25:32-08:00",
+        "updatedAt": "2026-12-29T22:29:21-08:00",
+        "feedRank": 5
+      }
+    },
+    {
+      "name": "Perplexity Guardian 1 Decider",
+      "maker": "Rohan Chaubey",
+      "category": "模型与推理",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "A fast security model that scores threats in one pass",
+      "signal": "公开 Feed 于 2026-12-29 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 57,
+      "opportunity": "围绕成本、延迟、隐私和部署约束形成面向场景的模型路由。",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 13 天",
+          "score": 52,
+          "ageDays": 13,
+          "firstSeenAt": "2026-12-20",
+          "firstSeenToday": false
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 7 位",
+          "score": 60,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-16T11:43:11-08:00",
+          "updatedAt": "2026-12-29T22:16:31-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-16T11:43:11-08:00",
+        "updatedAt": "2026-12-29T22:16:31-08:00",
+        "feedRank": 7
+      }
+    },
+    {
+      "name": "Poolside Desktop Assistant",
+      "maker": "fmerian",
+      "category": "Agent 技能与工具",
+      "target": "关注新产品与 AI 工作流的早期用户",
+      "description": "Run multiple coding agents on macOS",
+      "signal": "公开 Feed 于 2026-12-29 更新；Feed 不提供票数与精确日榜排名",
+      "heat": 57,
+      "opportunity": "把通用技能包装成可审计、可配置、可复用的垂直工作流。",
+      "url": "https://www.producthunt.com/products/poolside",
+      "status": "近期发布",
+      "axes": {
+        "novelty": {
+          "label": "新鲜度",
+          "value": "PH 发布 8 天",
+          "score": 57,
+          "ageDays": 8,
+          "firstSeenAt": "2026-12-30",
+          "firstSeenToday": true
+        },
+        "momentum": {
+          "label": "动量",
+          "value": "公开 Feed 第 8 位",
+          "score": 57,
+          "metric": "feed_position",
+          "dataGap": "公开 Feed 不提供票数和精确日榜排名"
+        },
+        "change": {
+          "label": "实质变化",
+          "value": "今日 Feed 更新",
+          "score": 58,
+          "material": false,
+          "publishedAt": "2026-12-22T03:52:46-08:00",
+          "updatedAt": "2026-12-29T17:57:26-08:00"
+        }
+      },
+      "sourceMeta": {
+        "publishedAt": "2026-12-22T03:52:46-08:00",
+        "updatedAt": "2026-12-29T17:57:26-08:00",
+        "feedRank": 8
+      }
+    }
+  ],
+  "updates": [
+    {
+      "name": "raea",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/shinyobjectz/raea/releases/tag/v0.3.0"
+    },
+    {
+      "name": "impeccable",
+      "change": "近 1 天有 Release",
+      "url": "https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.58"
+    },
+    {
+      "name": "agent-sprite-forge",
+      "change": "近 0 天有 Release",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.1"
+    },
+    {
+      "name": "Horizon",
+      "change": "近 2 天有 Release",
+      "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.1.0"
+    }
+  ],
+  "crossOpportunities": [
+    {
+      "ability": "高动量公开项目",
+      "demand": "用户希望快速采用，但需要明确失败边界",
+      "concept": "面向单一流程的Agent 技能与工具产品包",
+      "confidence": "中高置信",
+      "sources": [
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    },
+    {
+      "ability": "近期新建 / 发布与首次捕获信号",
+      "demand": "产品经理需要区分新项目与旧项目重新升温",
+      "concept": "带项目年龄、首次捕获和榜单变化的机会监控器",
+      "confidence": "中高",
+      "sources": [
+        {
+          "label": "TinyASR by Telegram",
+          "url": "https://www.producthunt.com/products/telegram-messenger"
+        },
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ]
+    },
+    {
+      "ability": "Release 与产品 Feed 更新",
+      "demand": "团队只希望被真正重要的变化打扰",
+      "concept": "把普通 push 与实质产品更新分级的变更雷达",
+      "confidence": "中",
+      "sources": [
+        {
+          "label": "raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "label": "agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "raea",
+      "source": "GitHub",
+      "why": "+295 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "rank": 2,
+      "name": "impeccable",
+      "source": "GitHub",
+      "why": "+561 stars / today；今日首次捕获。",
+      "cost": "先阅读原始页面与快速开始说明，预计 20–60 分钟完成最小验证。",
+      "risk": "公开热度不等于稳定性；注意权限、依赖、数据与运行成本。",
+      "assumption": "目标项目能够暴露一个明确、可重复且可人工核验的工作流。",
+      "url": "https://github.com/pbakaus/impeccable"
+    }
+  ],
+  "actions": [
+    {
+      "minutes": 5,
+      "task": "先看三轴而不是总热度",
+      "outcome": "记录项目年龄、动量和实质变化证据"
+    },
+    {
+      "minutes": 10,
+      "task": "打开 raea 的原始页面",
+      "outcome": "确认 README、Release 与实际能力边界",
+      "url": "https://github.com/shinyobjectz/raea",
+      "linkLabel": "打开 raea"
+    },
+    {
+      "minutes": 10,
+      "task": "选择一个可人工复核的窄流程",
+      "outcome": "写清成功条件、权限边界和失败处理"
+    },
+    {
+      "minutes": 5,
+      "task": "定义 7 天验证指标",
+      "outcome": "记录节省时间、成功率和人工接管次数"
+    }
+  ],
+  "coverage": {
+    "historyDays": 30,
+    "historySnapshots": 28,
+    "duplicatesExcluded": 0,
+    "status": "完整",
+    "note": "实时采集于 2026-12-30T14:34:14+08:00。GitHub Trending 为采集时点快照；Product Hunt 使用公开 Feed，不猜测缺失的票数和精确排名。当前已有 28 个此前日期快照。",
+    "snapshotPath": "snapshots/2026-12-30/snapshot.json",
+    "sources": [
+      {
+        "name": "GitHub Trending · Daily",
+        "status": "实时",
+        "url": "https://github.com/trending?since=daily"
+      },
+      {
+        "name": "GitHub Trending · Weekly",
+        "status": "实时",
+        "url": "https://github.com/trending?since=weekly"
+      },
+      {
+        "name": "Product Hunt · Public Feed",
+        "status": "实时 · 无票数排名",
+        "url": "https://www.producthunt.com/feed"
+      },
+      {
+        "name": "GitHub Repository / Release API",
+        "status": "实时",
+        "url": "https://api.github.com/"
+      }
+    ]
+  }
+}
